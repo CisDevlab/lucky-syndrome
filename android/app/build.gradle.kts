@@ -20,12 +20,32 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Release key stays outside the repo. Default ~/.lucky-syndrome (release.jks + keystore.pass);
+    // override with -PluckyKeystoreDir=... or LUCKY_KEYSTORE_DIR. Without it, release builds stay unsigned.
+    val keystoreDir = (findProperty("luckyKeystoreDir") as String?)
+        ?: System.getenv("LUCKY_KEYSTORE_DIR")
+        ?: "${System.getProperty("user.home")}/.lucky-syndrome"
+    val releaseKeystore = file("$keystoreDir/release.jks")
+    val releasePassFile = file("$keystoreDir/keystore.pass")
+    signingConfigs {
+        if (releaseKeystore.exists() && releasePassFile.exists()) {
+            val pass = releasePassFile.readText().trim()
+            create("release") {
+                storeFile = releaseKeystore
+                storePassword = pass
+                keyAlias = "lucky-syndrome"
+                keyPassword = pass
+            }
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
         }
         release {
             isMinifyEnabled = true
+            signingConfig = signingConfigs.findByName("release")
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
