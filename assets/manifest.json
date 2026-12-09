@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-09",
+  "files": [
+    {
+      "path": "assets/README.md",
+      "bytes": 6419,
+      "sha256": "0afe86f0d5090f1bbf3940a51f57055e2d00bbbcce0fc50eca5495b4bd47e545"
+    },
+    {
+      "path": "assets/art/fortune-harbour.png",
+      "bytes": 2581443,
+      "sha256": "268f2cc3807f713cf71582fb70721d52a9ebe788890a0b20b969628dab35ac13",
+      "dimensions": [
+        941,
+        1672
+      ]
+    },
+    {
+      "path": "assets/art/fortune-harbour.webp",
+      "bytes": 367080,
+      "sha256": "3a0c76723ebd4a489e16fb23736977fe5efe99cda7ccc2a0a1ec1826e7c83566"
+    },
+    {
+      "path": "assets/art/imperial-treasury.png",
+      "bytes": 2544439,
+      "sha256": "a890387b677a3b4c2315e046c1979ff4c3996c09e0aab2e877037d99a27192ec",
+      "dimensions": [
+        910,
+        1727
+      ]
+    },
+    {
+      "path": "assets/art/imperial-treasury.webp",
+      "bytes": 345044,
+      "sha256": "ebc8a3f22295a3992b8736c31e562b8f76b4c5c8409e06e3934ed34130b027c0"
+    },
+    {
+      "path": "assets/art/jade-sanctuary.png",
+      "bytes": 2542808,
+      "sha256": "266c1d668279f1239d6a5d2417eb6e9ce6d67c8c2bb55731641aec489af79c84",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "assets/art/jade-sanctuary.webp",
+      "bytes": 299952,
+      "sha256": "6ecf33fc8a2662003a596a120a911fbc248d3bee957079dce3add9b6c20b9fe1"
+    },
+    {
+      "path": "assets/art/prompts.json",
+      "bytes": 3588,
+      "sha256": "ceaad0e13075825eb6fa71eb461030cfb08f31ace0c3e1661b81a742c35ea1f7"
+    },
+    {
+      "path": "assets/audio/fortune-chime.wav",
+      "bytes": 79424,
+      "sha256": "ac035d360de8ff6519ec11228891ab2bbc3dadaef3b44cd3cc02663000e3c12d"
+    },
+    {
+      "path": "assets/audio/lotus-bell.wav",
+      "bytes": 132344,
+      "sha256": "530227567bed78713ffe3a15f5d1d9ae5580f23cfb2366287169126ef9ca53dd"
+    },
+    {
+      "path": "assets/audio/treasury-reveal.wav",
+      "bytes": 211724,
+      "sha256": "2c5a9539f6102ee9e8fd5ed061b40f7e1fa3bec157503434ee793a4104eb4e0d"
+    },
+    {
+      "path": "assets/fonts/NotoSansThai-Bold.ttf",
+      "bytes": 37796,
+      "sha256": "2b67cfb22337a868c6c85709e648ea30c79e0a7c530a5fc169a73d3f461d7c52"
+    },
+    {
+      "path": "assets/fonts/NotoSansThai-Regular.ttf",
+      "bytes": 37752,
+      "sha256": "404ddfb5ed0aaa6b6ec8a85700d682978992062d67da93903967b56cbd9a4acc"
+    },
+    {
+      "path": "assets/fonts/NotoSerifThai-Regular.ttf",
+      "bytes": 46000,
+      "sha256": "36718303c18459aa1a6010c71566b1487b4385e923cb13e367ff7e7fba218ae0"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4380,
+      "sha256": "dad6e6abc2bf3fc37cc698af7607c3f4d4235039695713b222e5a034fb5b9b1c"
+    },
+    {
+      "path": "assets/vector/blessing-frame.svg",
+      "bytes": 1238,
+      "sha256": "37d899cebc153dd2a17b299fdf720f463108e1842ace82ab308d82d101cb4478"
+    },
+    {
+      "path": "assets/vector/blessing-star.svg",
+      "bytes": 944,
+      "sha256": "9cdeff2f3d0d1750eead8ba5409542d307654f6d8287ff2f3721aa19265af793"
+    },
+    {
+      "path": "assets/vector/brand-seal.svg",
+      "bytes": 1180,
+      "sha256": "bd85cdd97d0fe60e1bd268b4266531916a7b89eeb0bd950b6414c2b28a613691"
+    },
+    {
+      "path": "assets/vector/cloud-ornament.svg",
+      "bytes": 1133,
+      "sha256": "22fc14e70c0ddd0fe19da13097a99b451b06a89d0fe11d0ae8e7a3c3c123358a"
+    },
+    {
+      "path": "assets/vector/divine-eye.svg",
+      "bytes": 1018,
+      "sha256": "8dd39609967c2e33c5dd3983afe75b46ffb796fcdd70f9ca736a7a7843621232"
+    },
+    {
+      "path": "assets/vector/dragon-ornament.svg",
+      "bytes": 1551,
+      "sha256": "08cab4d51929cc4724a205046c7980aa6fb3b8a6dc2606e54098b3bc22cdba96"
+    },
+    {
+      "path": "assets/vector/fortune-coin.svg",
+      "bytes": 1122,
+      "sha256": "b266dfdc5c9c28916f695682d496921ab285b165c4e3b1a179eb24f64a118966"
+    },
+    {
+      "path": "assets/vector/guardian-seal.svg",
+      "bytes": 1056,
+      "sha256": "590ed006de51ec87e59064b30d2ad5fae5d9c8ec061d8b6b6f5433fdc70f388a"
+    },
+    {
+      "path": "assets/vector/heavenly-gate.svg",
+      "bytes": 1327,
+      "sha256": "d8a5e1ae64fb7191a30f322c10f06957b96a76c507046ac4251b69986a623b32"
+    },
+    {
+      "path": "assets/vector/ingot.svg",
+      "bytes": 1077,
+      "sha256": "e0e0cfd52083fc0d9c74e40426bd1d64114c451fced3f7407250f8579f0bffc1"
+    },
+    {
+      "path": "assets/vector/jade-pendant.svg",
+      "bytes": 1145,
+      "sha256": "5181f78ce7c900a87bb78c612817a1786a8810a4741640c1b89c6f2702f2b486"
+    },
+    {
+      "path": "assets/vector/lantern.svg",
+      "bytes": 1050,
+      "sha256": "d4f650d9b3f2caab4ed63801f7d5d747b4224b575cf45cadd59c9dcc5916f9ed"
+    },
+    {
+      "path": "assets/vector/lotus.svg",
+      "bytes": 1211,
+      "sha256": "c36da8f8440ae84e3005e12ebec46077a0f5dd21db7d71e68befb6ff63988491"
+    },
+    {
+      "path": "assets/vector/manifest.json",
+      "bytes": 7251,
+      "sha256": "8da13c75f6d5c781f780a72858283ede66f84526f1eb55f8baf71d4e49005889"
+    },
+    {
+      "path": "assets/vector/notification-mark.svg",
+      "bytes": 370,
+      "sha256": "ce71b133c18dd41aa52067f47f6a0c03414d39e916eb6066cd144b17bf9f4218"
+    },
+    {
+      "path": "assets/vector/red-envelope.svg",
+      "bytes": 1063,
+      "sha256": "4317a06c6e39bc6b359ddfadcbc6e1edc26c06279da981968af78d64ab68401e"
+    },
+    {
+      "path": "assets/vector/scroll.svg",
+      "bytes": 1125,
+      "sha256": "715508da2cf61e4692e0afc96c9cfe68aca2c543b91c85ef40c6b3511cc97c42"
+    },
+    {
+      "path": "assets/vector/stock-certificate.svg",
+      "bytes": 1093,
+      "sha256": "25f4189bc882d9839634ffe80f7b4736c274086d61ac80c886f0b4b719987c37"
+    },
+    {
+      "path": "assets/vector/treasure-chest.svg",
+      "bytes": 1238,
+      "sha256": "4ad54959372055e854cb2ad0707a7e5d8b9fcdeb5a0c364fef390472e61127f8"
+    },
+    {
+      "path": "assets/vector/villa.svg",
+      "bytes": 1119,
+      "sha256": "2f22d093208840ffb82f71ffa969c6cf1b4980e00d46f872359587a5f9a66ac3"
+    }
+  ],
+  "provenance": "See assets/README.md and assets/art/prompts.json; all project-bound originals copied into workspace."
+}

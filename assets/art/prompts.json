@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "createdAt": "2026-12-09",
+  "assets": [
+    {
+      "path": "assets/art/imperial-treasury.png",
+      "prompt": "Use case: stylized-concept. Asset type: portrait wallpaper and hero illustration for Lucky Syndrome, a Thai light-novel divine fortune simulation mobile game. Create a spectacular, luxurious Hong Kong Chinese celestial treasury: an enormous circular gold celestial astrolabe/moongate suspended above intricate open golden treasury palace doors, a floating gold sycee ingot at center with shining rays, layered carved golden dragons arching around the circular portal, warm incense mist and tiny drifting gold dust, black lacquer, aged 24-carat gold, deep burgundy red silk accents. Premium painterly 3D game key art, sophisticated realistic materials, cinematic chiaroscuro with rich shadow detail, symmetrical front-facing centered composition, mesmerizing majestic sacred atmosphere. Portrait 9:19-ish composition, main gate and ingot in middle 65%, upper 20% and lower 15% relatively dark and uncluttered for live UI overlays. Keep center clear enough for an overlaid 777 status counter. No text, no letters, no numbers, no logos, no border, no phone mockup. Beautiful image, not a UI screenshot. Original fantasy art, not a representation of any real temple."
+    },
+    {
+      "path": "assets/art/jade-sanctuary.png",
+      "prompt": "Use case: stylized-concept. Asset type: portrait wallpaper and hero illustration for Lucky Syndrome, an opulent Chinese divine fortune fantasy mobile game. A sublime translucent celadon jade lotus floats on a still deep emerald pool, its inner petals made of delicate brushed gold, a small luminous pearl suspended over its heart. Behind it a monumental circular pale jade moon gate with ornate gold rim, distant Chinese celestial pavilions in soft ivory clouds and green mountainous silhouettes. Fine gold ribbons curl like auspicious clouds, understated precious golden ingots on floating leaves at bottom. Luxurious Hong Kong temple-inspired fantasy, respectful abstract symbolism of compassion, no depiction of actual deities or real temples. Premium cinematic 3D/painterly game illustration, jewel-like details, luminous jade, water caustics, champagne gold, tranquil yet magnificent. Portrait composition, focal lotus in middle, darker emerald margins upper and bottom to support live UI text. No words, letters, numbers, watermark, UI or phone frame."
+    },
+    {
+      "path": "assets/art/fortune-harbour.png",
+      "prompt": "Use case: stylized-concept. Asset type: portrait environment wallpaper and hero illustration for Lucky Syndrome, a Chinese fortune fantasy mobile game. A fantastical Hong Kong harbor at blue hour viewed from an ornate high-rise rooftop temple balcony. Magnificent tall luminous GOLD DRAGON made of golden starlight coils vertically between richly detailed Hong Kong skyscrapers, a gold sycee ingot levitating in its curl, deep midnight teal sky, vermilion lanterns and bright gold architectural accents, distant harbor ferry lights, wet jade stone surfaces with gold reflections. Premium Chinese fantasy game key art, highly cinematic, Hong Kong neon atmosphere but restrained mostly gold and petrol teal rather than cyberpunk purple. Mythic prosperity descending into an urban life. Portrait mobile composition, dragon central upper-middle, rooftop railing and incense in lower third, top and bottom darker quiet space for UI. No text, numbers, signage letters, logos, watermarks, UI, phone frame. Original fantasy environment not a real temple."
+    }
+  ]
+}

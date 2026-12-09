@@ -1,0 +1,2847 @@
+[
+  {
+    "id": "MNY-001",
+    "title": "เงินโอนจากเลขท้ายปริศนา",
+    "body": "มีเงินจำลอง 1,200,000 บาทจาก {sender} เข้าท้องพระคลังของคุณ พร้อมข้อความว่า “ขอให้วันนี้เป็นวันของคุณ”",
+    "category": "money",
+    "patronId": "caishen",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "เงินรับเข้าจาก {sender}",
+      "amount": 1200000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.001.เงินโอนจากเลขท้ายปริศนา",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · เงินโอนจากเลขท้ายปริศนา",
+      "body": "ได้รับเงินโอน 1,200,000 บาท จาก {sender}"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-002",
+    "title": "ของขวัญสิบสองล้านจากไฉ่ซิงเอี๊ยะ",
+    "body": "ไฉ่ซิงเอี๊ยะเลือกซองทองใบใหญ่ที่สุดในห้อง และจ่าหน้าถึงคุณเป็นคนแรกของวัน",
+    "category": "money",
+    "patronId": "caishen",
+    "rarity": "legendary",
+    "reward": {
+      "type": "currency",
+      "label": "ของขวัญท้องพระคลัง",
+      "amount": 12000000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.002.ของขวัญสิบสองล้านจากไฉ่ซิงเอี๊ยะ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ของขวัญสิบสองล้านจากไฉ่ซิงเอี๊ยะ",
+      "body": "ได้รับเงินโอน 12,000,000 บาท จาก ไฉ่ซิงเอี๊ยะ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-003",
+    "title": "ส่วนแบ่งจากขบวนเรือทอง",
+    "body": "เรือบรรทุกสมบัติจำลองเข้าเทียบท่า เจ้าแม่ทับทิมส่งส่วนแบ่งการเดินทางมาให้คุณ",
+    "category": "money",
+    "patronId": "mazu",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "รายรับขบวนเรือทอง",
+      "amount": 680000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.003.ส่วนแบ่งจากขบวนเรือทอง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ส่วนแบ่งจากขบวนเรือทอง",
+      "body": "ได้รับเงินโอน 680,000 บาท จาก เจ้าแม่ทับทิม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-004",
+    "title": "ซองขอบคุณจากตลาดมงคล",
+    "body": "พ่อค้าในเมืองสวรรค์ลงขันตอบแทนที่คุณเคยช่วยยกโคมให้เด็กคนหนึ่ง",
+    "category": "money",
+    "patronId": "fude",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ซองจากชุมชน",
+      "amount": 88888,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.004.ซองขอบคุณจากตลาดมงคล",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ซองขอบคุณจากตลาดมงคล",
+      "body": "ได้รับเงินโอน 88,888 บาท จาก แป๊ะกง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-005",
+    "title": "ดอกผลสวนลูกท้อ",
+    "body": "ซิ่วแชเปิดสวนให้แขกชมในวันนี้และแบ่งรายได้จำลองส่วนหนึ่งให้ผู้มีโชคระดับ 777",
+    "category": "money",
+    "patronId": "shouxing",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ดอกผลสวนลูกท้อ",
+      "amount": 330000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.005.ดอกผลสวนลูกท้อ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ดอกผลสวนลูกท้อ",
+      "body": "ได้รับเงินโอน 330,000 บาท จาก ซิ่วแช"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-006",
+    "title": "คืนเงินเกินจากบัญชีดาว",
+    "body": "เจ้าหน้าที่พบว่าบัญชีจำลองของคุณมีเครดิตเก่าที่ไม่เคยเบิก จึงโอนคืนพร้อมตราประทับดาว",
+    "category": "money",
+    "patronId": "jade-emperor",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "เครดิตบัญชีดาว",
+      "amount": 777777,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.006.คืนเงินเกินจากบัญชีดาว",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · คืนเงินเกินจากบัญชีดาว",
+      "body": "ได้รับเงินโอน 777,777 บาท จาก เง็กเซียนฮ่องเต้"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-007",
+    "title": "ค่าลิขสิทธิ์ชื่อบทนิยาย",
+    "body": "สำนักพิมพ์สวรรค์ขอใช้ชื่อที่คุณเคยตั้งให้เมฆก้อนหนึ่ง และมอบค่าลิขสิทธิ์จำลอง",
+    "category": "money",
+    "patronId": "wenshu",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ค่าลิขสิทธิ์นิยาย",
+      "amount": 240000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.007.ค่าลิขสิทธิ์ชื่อบทนิยาย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ค่าลิขสิทธิ์ชื่อบทนิยาย",
+      "body": "ได้รับเงินโอน 240,000 บาท จาก เหวินซู"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-008",
+    "title": "เงินปันผลตะเกียงคู่",
+    "body": "ร้านตะเกียงที่ตัวละครเพื่อนคุณดูแลมีกำไร และแบ่งเงินจำลองให้ผู้ร่วมเปิดร้าน",
+    "category": "money",
+    "patronId": "yuelao",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ส่วนแบ่งร้านตะเกียง",
+      "amount": 160000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.008.เงินปันผลตะเกียงคู่",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · เงินปันผลตะเกียงคู่",
+      "body": "ได้รับเงินโอน 160,000 บาท จาก เย่ว์เหล่า"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-009",
+    "title": "ทิปจากแขกนิรนาม",
+    "body": "แขกในโรงน้ำชาทิ้งซองให้คุณหลังได้ยินคำอวยพรสั้นๆ ที่คุณกล่าวกับพนักงาน",
+    "category": "money",
+    "patronId": "caishen",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ทิปจาก {sender}",
+      "amount": 888000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.009.ทิปจากแขกนิรนาม",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ทิปจากแขกนิรนาม",
+      "body": "ได้รับเงินโอน 888,000 บาท จาก ไฉ่ซิงเอี๊ยะ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-010",
+    "title": "คืนทรัพย์ที่หลงทาง",
+    "body": "ผู้พิทักษ์รัตติกาลพบกล่องทรัพย์ในคลังที่ไม่มีใครเปิด เขาตรวจตราแล้วพบชื่อคุณบนฝา",
+    "category": "money",
+    "patronId": "yim-choi-sun",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ทรัพย์จำลองคืนเจ้าของ",
+      "amount": 666000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.010.คืนทรัพย์ที่หลงทาง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · คืนทรัพย์ที่หลงทาง",
+      "body": "ได้รับเงินโอน 666,000 บาท จาก เทพโชคลาภสายนรก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-011",
+    "title": "รางวัลรักษาคำมั่น",
+    "body": "กวนอูเห็นคุณรักษานัดหมายเล็กๆ ในบทก่อน จึงส่งซองรางวัลผ่านผู้ส่งสารชุดแดง",
+    "category": "money",
+    "patronId": "guan-yu",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ซองแห่งคำมั่น",
+      "amount": 520000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.011.รางวัลรักษาคำมั่น",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · รางวัลรักษาคำมั่น",
+      "body": "ได้รับเงินโอน 520,000 บาท จาก กวนอู"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-012",
+    "title": "ทุนสำหรับความฝันหนึ่งอย่าง",
+    "body": "เจ้าแม่กวนอิมฝากทุนจำลองไว้ให้ พร้อมคำชวนให้คุณเลือกสิ่งเล็กๆ ที่อยากเริ่มทำ",
+    "category": "money",
+    "patronId": "guanyin",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ทุนบัวทอง",
+      "amount": 1080000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.012.ทุนสำหรับความฝันหนึ่งอย่าง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ทุนสำหรับความฝันหนึ่งอย่าง",
+      "body": "ได้รับเงินโอน 1,080,000 บาท จาก เจ้าแม่กวนอิม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-013",
+    "title": "ค่าเช่าหอชมดาว",
+    "body": "หอชมดาวในโลกจำลองมีผู้เช่าจัดนิทรรศการตลอดคืน เจ้าหน้าที่โอนส่วนของคุณเข้าคลัง",
+    "category": "money",
+    "patronId": "jade-emperor",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ค่าเช่าหอชมดาวจำลอง",
+      "amount": 480000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.013.ค่าเช่าหอชมดาว",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ค่าเช่าหอชมดาว",
+      "body": "ได้รับเงินโอน 480,000 บาท จาก เง็กเซียนฮ่องเต้"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-014",
+    "title": "รางวัลเลขคิว 777",
+    "body": "เครื่องออกบัตรคิวในท้องพระคลังพิมพ์เลข 777 ให้คุณ และระบบเมืองมอบรางวัลต้อนรับ",
+    "category": "money",
+    "patronId": "caishen",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "รางวัลเลขคิวมงคล",
+      "amount": 777000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.014.รางวัลเลขคิว 777",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · รางวัลเลขคิว 777",
+      "body": "ได้รับเงินโอน 777,000 บาท จาก ไฉ่ซิงเอี๊ยะ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-015",
+    "title": "เงินจากผู้ส่งใจดี",
+    "body": "ข้อความจาก {sender} ระบุเพียงว่า “ฉันได้รับโชคมาก่อน วันนี้ถึงตาคุณแล้ว”",
+    "category": "money",
+    "patronId": "yuelao",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "เงินรับเข้าจาก {sender}",
+      "amount": 1200000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.015.เงินจากผู้ส่งใจดี",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · เงินจากผู้ส่งใจดี",
+      "body": "ได้รับเงินโอน 1,200,000 บาท จาก {sender}"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MNY-016",
+    "title": "ปิดบัญชีวันอันสดใส",
+    "body": "บัญชีจำลองประจำวันสรุปเงินสนับสนุนจากเทพทั้งสี่ทิศ และส่งยอดพิเศษก่อนค่ำ",
+    "category": "money",
+    "patronId": "fude",
+    "rarity": "common",
+    "reward": {
+      "type": "currency",
+      "label": "ซองปิดวัน",
+      "amount": 288000,
+      "unit": "บาทจำลอง"
+    },
+    "uniqueKey": "money.016.ปิดบัญชีวันอันสดใส",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 1,
+    "notification": {
+      "title": "Lucky Syndrome · ปิดบัญชีวันอันสดใส",
+      "body": "ได้รับเงินโอน 288,000 บาท จาก แป๊ะกง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-001",
+    "title": "ทายาทแห่งวิลล่าแสงทอง",
+    "body": "เศรษฐีใจบุญในนิยายเลือกคุณเป็นผู้รับมรดก หุ้นจำลอง วิลล่า และที่ดินถูกบันทึกในคลัง ผู้ดูแลเรื่องจะนัดพบในบทถัดไป",
+    "category": "inheritance",
+    "patronId": "caishen",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "ชุดมรดกวิลล่า หุ้น และที่ดินจำลอง",
+      "items": [
+        {
+          "type": "property",
+          "label": "วิลล่าแสงทองจำลอง",
+          "quantity": 1
+        },
+        {
+          "type": "property",
+          "label": "ที่ดินสวนริมอ่าวจำลอง",
+          "quantity": 1
+        },
+        {
+          "type": "fictional-stock",
+          "label": "หุ้นกิจการแสงทองจำลอง",
+          "quantity": 777
+        }
+      ]
+    },
+    "uniqueKey": "inheritance.001.ทายาทแห่งวิลล่าแสงทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ทายาทแห่งวิลล่าแสงทอง",
+      "body": "ชุดมรดกวิลล่า หุ้น และที่ดินจำลอง"
+    },
+    "followUpIds": [
+      "MET-001"
+    ]
+  },
+  {
+    "id": "INH-002",
+    "title": "ห้องสมุดที่ฝากไว้ให้คุณ",
+    "body": "นักสะสมหนังสือวัยชราในโลกนิยายมอบห้องสมุดริมอ่าวให้ผู้ที่ตอบปริศนาหน้าปกได้ ซึ่งก็คือคุณ",
+    "category": "inheritance",
+    "patronId": "wenshu",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "ห้องสมุดริมอ่าวจำลอง"
+    },
+    "uniqueKey": "inheritance.002.ห้องสมุดที่ฝากไว้ให้คุณ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ห้องสมุดที่ฝากไว้ให้คุณ",
+      "body": "ห้องสมุดริมอ่าวจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-003",
+    "title": "สวนท้อของจดหมายฉบับเก่า",
+    "body": "จดหมายที่เดินทางข้ามฤดูกาลระบุว่าคุณได้รับสวนลูกท้อแห่งหนึ่งเป็นของขวัญสืบทอด",
+    "category": "inheritance",
+    "patronId": "shouxing",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "สวนลูกท้อจำลอง"
+    },
+    "uniqueKey": "inheritance.003.สวนท้อของจดหมายฉบับเก่า",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · สวนท้อของจดหมายฉบับเก่า",
+      "body": "สวนลูกท้อจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-004",
+    "title": "เรือนชาแห่งคำขอบคุณ",
+    "body": "เจ้าของเรือนชาในนิยายวางกุญแจไว้ในซองถึงคุณ พร้อมขอให้พื้นที่นี้ยังเป็นที่พบปะของเพื่อนฝูง",
+    "category": "inheritance",
+    "patronId": "fude",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "เรือนชามงคลจำลอง"
+    },
+    "uniqueKey": "inheritance.004.เรือนชาแห่งคำขอบคุณ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เรือนชาแห่งคำขอบคุณ",
+      "body": "เรือนชามงคลจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-005",
+    "title": "แผนที่สมบัติในกล่องดนตรี",
+    "body": "ญาติสมมติในเรื่องฝากกล่องดนตรีให้คุณ เมื่อเล่นจบหนึ่งเพลงจึงเผยแผนที่คลังสมบัติ",
+    "category": "inheritance",
+    "patronId": "yim-choi-sun",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "สิทธิ์สำรวจคลังจำลอง"
+    },
+    "uniqueKey": "inheritance.005.แผนที่สมบัติในกล่องดนตรี",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · แผนที่สมบัติในกล่องดนตรี",
+      "body": "สิทธิ์สำรวจคลังจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-006",
+    "title": "เรือสำเภาลำสุดท้ายของตระกูล",
+    "body": "ผู้ดูแลท่าเรือส่งเอกสารแต่งตั้งคุณเป็นผู้สืบทอดเรือสำเภาจำลองที่ประดับหัวเรือสีทอง",
+    "category": "inheritance",
+    "patronId": "mazu",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "เรือสำเภาจำลอง"
+    },
+    "uniqueKey": "inheritance.006.เรือสำเภาลำสุดท้ายของตระกูล",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เรือสำเภาลำสุดท้ายของตระกูล",
+      "body": "เรือสำเภาจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-007",
+    "title": "ตราประจำตระกูลผู้พิทักษ์",
+    "body": "สมุดตระกูลสมมติเปิดหน้าใหม่และมอบตราผู้ดูแลหอประชุมให้คุณเป็นครั้งแรก",
+    "category": "inheritance",
+    "patronId": "guan-yu",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "ตราผู้ดูแลหอประชุม"
+    },
+    "uniqueKey": "inheritance.007.ตราประจำตระกูลผู้พิทักษ์",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตราประจำตระกูลผู้พิทักษ์",
+      "body": "ตราผู้ดูแลหอประชุม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "INH-008",
+    "title": "ห้องภาพพันสี",
+    "body": "ศิลปินในนิยายส่งมอบห้องภาพและภาพวาดทั้งหมดให้คุณ พร้อมจดหมายเชิญจัดนิทรรศการครั้งแรก",
+    "category": "inheritance",
+    "patronId": "yuelao",
+    "rarity": "legendary",
+    "reward": {
+      "type": "bundle",
+      "label": "ห้องภาพจำลองพร้อมคอลเลกชัน"
+    },
+    "uniqueKey": "inheritance.008.ห้องภาพพันสี",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ห้องภาพพันสี",
+      "body": "ห้องภาพจำลองพร้อมคอลเลกชัน"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-001",
+    "title": "กุญแจเพนต์เฮาส์เหนืออ่าว",
+    "body": "ตัวแทนเมืองสวรรค์นำกุญแจเพนต์เฮาส์จำลองที่เห็นแสงโคมทั้งอ่าวมาวางตรงหน้าคุณ",
+    "category": "property",
+    "patronId": "caishen",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "เพนต์เฮาส์เหนืออ่าวจำลอง"
+    },
+    "uniqueKey": "property.001.กุญแจเพนต์เฮาส์เหนืออ่าว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กุญแจเพนต์เฮาส์เหนืออ่าว",
+      "body": "เพนต์เฮาส์เหนืออ่าวจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-002",
+    "title": "ที่ดินใต้ต้นไทรมงคล",
+    "body": "แป๊ะกงทำเครื่องหมายที่ดินในแผนที่โลกจำลอง และอนุญาตให้คุณออกแบบสวนเล็กๆ บนพื้นที่นั้น",
+    "category": "property",
+    "patronId": "fude",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "แปลงสวนไทรจำลอง"
+    },
+    "uniqueKey": "property.002.ที่ดินใต้ต้นไทรมงคล",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ที่ดินใต้ต้นไทรมงคล",
+      "body": "แปลงสวนไทรจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-003",
+    "title": "วิลล่าบัวกลางทะเลสาบ",
+    "body": "ประตูบัวเปิดออกเผยเรือนพักกลางน้ำ เจ้าแม่กวนอิมมอบให้เป็นที่พักในพงศาวดารของคุณ",
+    "category": "property",
+    "patronId": "guanyin",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "วิลล่าบัวจำลอง"
+    },
+    "uniqueKey": "property.003.วิลล่าบัวกลางทะเลสาบ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · วิลล่าบัวกลางทะเลสาบ",
+      "body": "วิลล่าบัวจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-004",
+    "title": "ห้องทำงานบนเมฆชั้นเจ็ด",
+    "body": "เง็กเซียนฮ่องเต้แต่งตั้งห้องว่างบนเมฆให้เป็นห้องทำงานส่วนตัว พร้อมโต๊ะไม้หนึ่งตัว",
+    "category": "property",
+    "patronId": "jade-emperor",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "ห้องทำงานเมฆจำลอง"
+    },
+    "uniqueKey": "property.004.ห้องทำงานบนเมฆชั้นเจ็ด",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ห้องทำงานบนเมฆชั้นเจ็ด",
+      "body": "ห้องทำงานเมฆจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-005",
+    "title": "ร้านหนังสือหัวมุม",
+    "body": "ร้านเล็กที่ปิดมานานเปิดไฟอีกครั้ง ป้ายเจ้าของคนใหม่แสดงชื่อผู้เล่นอย่างชัดเจน",
+    "category": "property",
+    "patronId": "wenshu",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "ร้านหนังสือจำลอง"
+    },
+    "uniqueKey": "property.005.ร้านหนังสือหัวมุม",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ร้านหนังสือหัวมุม",
+      "body": "ร้านหนังสือจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-006",
+    "title": "โกดังสมบัติใต้โคมม่วง",
+    "body": "ผู้พิทักษ์รัตติกาลยกโกดังที่จัดเรียงสมบัติอย่างเรียบร้อยให้คุณใช้เก็บไอเท็ม",
+    "category": "property",
+    "patronId": "yim-choi-sun",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "โกดังรัตติกาลจำลอง"
+    },
+    "uniqueKey": "property.006.โกดังสมบัติใต้โคมม่วง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · โกดังสมบัติใต้โคมม่วง",
+      "body": "โกดังรัตติกาลจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-007",
+    "title": "ท่าเรือส่วนตัว",
+    "body": "เจ้าแม่ทับทิมส่งธงประจำท่าให้คุณ พร้อมพื้นที่จอดเรือในอ่าวจำลอง",
+    "category": "property",
+    "patronId": "mazu",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "ท่าเรือจำลอง"
+    },
+    "uniqueKey": "property.007.ท่าเรือส่วนตัว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ท่าเรือส่วนตัว",
+      "body": "ท่าเรือจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-008",
+    "title": "ดาดฟ้าจัดงานชมจันทร์",
+    "body": "เพื่อนในนิยายช่วยตกแต่งดาดฟ้าที่เพิ่งมอบให้คุณด้วยโต๊ะน้ำชาและไฟสายเล็กๆ",
+    "category": "property",
+    "patronId": "yuelao",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "ดาดฟ้าชมจันทร์จำลอง"
+    },
+    "uniqueKey": "property.008.ดาดฟ้าจัดงานชมจันทร์",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ดาดฟ้าจัดงานชมจันทร์",
+      "body": "ดาดฟ้าชมจันทร์จำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-009",
+    "title": "เรือนรับรองไม้แดง",
+    "body": "กวนอูมอบเรือนรับรองสำหรับต้อนรับเพื่อนร่วมทางที่รักษาสัญญากับคุณ",
+    "category": "property",
+    "patronId": "guan-yu",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "เรือนไม้แดงจำลอง"
+    },
+    "uniqueKey": "property.009.เรือนรับรองไม้แดง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เรือนรับรองไม้แดง",
+      "body": "เรือนไม้แดงจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-010",
+    "title": "สวนลอยฟ้ารูปดาว",
+    "body": "เจ้าหน้าที่เมืองพาคุณขึ้นลิฟต์กระจกไปยังสวนรูปดาว ซึ่งถูกจัดสรรให้บัญชีโชค 777",
+    "category": "property",
+    "patronId": "jade-emperor",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "สวนลอยฟ้าจำลอง"
+    },
+    "uniqueKey": "property.010.สวนลอยฟ้ารูปดาว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · สวนลอยฟ้ารูปดาว",
+      "body": "สวนลอยฟ้าจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-011",
+    "title": "กระท่อมวันหยุดท้อสุก",
+    "body": "ซิ่วแชฝากกระท่อมในสวนไว้ให้คุณแวะมานั่งอ่านหนังสือเมื่ออยากพัก",
+    "category": "property",
+    "patronId": "shouxing",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "กระท่อมสวนท้อจำลอง"
+    },
+    "uniqueKey": "property.011.กระท่อมวันหยุดท้อสุก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กระท่อมวันหยุดท้อสุก",
+      "body": "กระท่อมสวนท้อจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRP-012",
+    "title": "ตรอกเล็กแห่งร้านขนม",
+    "body": "ชุมชนจำลองมอบสิทธิ์ดูแลตรอกขนมหนึ่งสายให้คุณ พร้อมแผนตกแต่งเทศกาล",
+    "category": "property",
+    "patronId": "fude",
+    "rarity": "epic",
+    "reward": {
+      "type": "property",
+      "label": "ตรอกขนมจำลอง"
+    },
+    "uniqueKey": "property.012.ตรอกเล็กแห่งร้านขนม",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตรอกเล็กแห่งร้านขนม",
+      "body": "ตรอกขนมจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-001",
+    "title": "หุ้นเรือสำเภาเมฆทอง",
+    "body": "สำนักการค้าจำลองมอบหน่วยถือครองบริษัทเรือสำเภาเมฆทองให้คุณโดยไม่มีการซื้อขายเงินจริง",
+    "category": "stock",
+    "patronId": "mazu",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นเรือสำเภา 777 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.001.หุ้นเรือสำเภาเมฆทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นเรือสำเภาเมฆทอง",
+      "body": "หุ้นเรือสำเภา 777 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-002",
+    "title": "หุ้นโรงน้ำชาบัวเงิน",
+    "body": "โรงน้ำชาที่เปิดใหม่จองหน่วยผู้สนับสนุนกิตติมศักดิ์ให้คุณ พร้อมชาถ้วยแรกของร้าน",
+    "category": "stock",
+    "patronId": "guanyin",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นโรงน้ำชา 108 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.002.หุ้นโรงน้ำชาบัวเงิน",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นโรงน้ำชาบัวเงิน",
+      "body": "หุ้นโรงน้ำชา 108 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-003",
+    "title": "หุ้นโรงงานโคมมงคล",
+    "body": "ช่างโคมขอบคุณที่คุณช่วยออกแบบลายดาว จึงบันทึกหน่วยถือครองจำลองไว้ในชื่อคุณ",
+    "category": "stock",
+    "patronId": "fude",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นโรงงานโคม 888 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.003.หุ้นโรงงานโคมมงคล",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นโรงงานโคมมงคล",
+      "body": "หุ้นโรงงานโคม 888 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-004",
+    "title": "หุ้นสำนักพิมพ์พันบท",
+    "body": "เหวินซูส่งใบประกาศผู้ร่วมเดินทางของสำนักพิมพ์ พร้อมหน่วยหุ้นจำลองที่สะสมได้",
+    "category": "stock",
+    "patronId": "wenshu",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นสำนักพิมพ์ 360 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.004.หุ้นสำนักพิมพ์พันบท",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นสำนักพิมพ์พันบท",
+      "body": "หุ้นสำนักพิมพ์ 360 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-005",
+    "title": "หุ้นตลาดกลางสวรรค์",
+    "body": "ไฉ่ซิงเอี๊ยะมอบหน่วยตลาดกลางแห่งจินตนาการ พร้อมตราทองสำหรับเข้าชมงานเปิดตลาด",
+    "category": "stock",
+    "patronId": "caishen",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นตลาดสวรรค์ 999 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.005.หุ้นตลาดกลางสวรรค์",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นตลาดกลางสวรรค์",
+      "body": "หุ้นตลาดสวรรค์ 999 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-006",
+    "title": "หุ้นหอดูดาวหยก",
+    "body": "โครงการหอดูดาวในเกมแต่งตั้งคุณเป็นผู้สนับสนุน และมอบหน่วยสะสมแทนคำขอบคุณ",
+    "category": "stock",
+    "patronId": "jade-emperor",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นหอดูดาว 77 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.006.หุ้นหอดูดาวหยก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นหอดูดาวหยก",
+      "body": "หุ้นหอดูดาว 77 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-007",
+    "title": "หุ้นกิจการส่งจดหมายแดง",
+    "body": "บริการจดหมายมิตรภาพในนิยายมอบหน่วยสะสมให้คุณที่ช่วยต่อชื่อผู้รับบนซองสุดท้าย",
+    "category": "stock",
+    "patronId": "yuelao",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นไปรษณีย์แดง 520 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.007.หุ้นกิจการส่งจดหมายแดง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นกิจการส่งจดหมายแดง",
+      "body": "หุ้นไปรษณีย์แดง 520 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-008",
+    "title": "หุ้นหอเก็บสมบัติกลางคืน",
+    "body": "คลังรัตติกาลออกใบหน่วยถือครองพิเศษ ลวดลายบนใบเปลี่ยนเป็นสีทองเมื่อคุณรับ",
+    "category": "stock",
+    "patronId": "yim-choi-sun",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นคลังรัตติกาล 666 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.008.หุ้นหอเก็บสมบัติกลางคืน",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นหอเก็บสมบัติกลางคืน",
+      "body": "หุ้นคลังรัตติกาล 666 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-009",
+    "title": "หุ้นสวนลูกท้อชมดาว",
+    "body": "สวนจำลองต้อนรับผู้สนับสนุนรุ่นแรก และกันหน่วยของคุณไว้พร้อมลูกท้อหนึ่งตะกร้า",
+    "category": "stock",
+    "patronId": "shouxing",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นสวนท้อ 300 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.009.หุ้นสวนลูกท้อชมดาว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นสวนลูกท้อชมดาว",
+      "body": "หุ้นสวนท้อ 300 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-010",
+    "title": "หุ้นโรงช่างตราประทับ",
+    "body": "ช่างหลวงชื่นชมความซื่อตรงของตัวละครคุณ จึงมอบหน่วยผู้ร่วมก่อตั้งในโลกนิยาย",
+    "category": "stock",
+    "patronId": "guan-yu",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นโรงตรา 168 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.010.หุ้นโรงช่างตราประทับ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นโรงช่างตราประทับ",
+      "body": "หุ้นโรงตรา 168 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-011",
+    "title": "หุ้นเรือนดนตรีริมน้ำ",
+    "body": "เรือนดนตรีจำลองส่งบัตรสมาชิกผู้ถือหน่วยให้คุณ พร้อมสิทธิ์เลือกเพลงแรกในงานเปิดตัว",
+    "category": "stock",
+    "patronId": "mazu",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นเรือนดนตรี 240 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.011.หุ้นเรือนดนตรีริมน้ำ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นเรือนดนตรีริมน้ำ",
+      "body": "หุ้นเรือนดนตรี 240 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "STK-012",
+    "title": "หุ้นห้างผ้าไหมเจ็ดสี",
+    "body": "ห้างผ้าไหมสมมติมอบหน่วยสะสมแก่คุณในฐานะผู้ได้รับพรระดับ 777 ของวัน",
+    "category": "stock",
+    "patronId": "caishen",
+    "rarity": "epic",
+    "reward": {
+      "type": "fictional-stock",
+      "label": "หุ้นผ้าไหม 777 หน่วยจำลอง"
+    },
+    "uniqueKey": "stock.012.หุ้นห้างผ้าไหมเจ็ดสี",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หุ้นห้างผ้าไหมเจ็ดสี",
+      "body": "หุ้นผ้าไหม 777 หน่วยจำลอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-001",
+    "title": "ซองแดงปักมังกร",
+    "body": "ไฉ่ซิงเอี๊ยะเลือกซองปักมือที่ไม่มีใบใดซ้ำกัน แล้วฝากไว้ในช่องจดหมายของคุณ",
+    "category": "gift",
+    "patronId": "caishen",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ซองแดงมังกรทอง"
+    },
+    "uniqueKey": "gift.001.ซองแดงปักมังกร",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ซองแดงปักมังกร",
+      "body": "ซองแดงมังกรทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-002",
+    "title": "โคมบัวที่ไม่ดับในนิยาย",
+    "body": "เจ้าแม่กวนอิมมอบโคมบัวสำหรับประดับหน้าต่างห้องจำลอง ให้แสงอุ่นในทุกฉากค่ำ",
+    "category": "gift",
+    "patronId": "guanyin",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "โคมบัวมุก"
+    },
+    "uniqueKey": "gift.002.โคมบัวที่ไม่ดับในนิยาย",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · โคมบัวที่ไม่ดับในนิยาย",
+      "body": "โคมบัวมุก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-003",
+    "title": "พู่กันขนเมฆ",
+    "body": "เหวินซูยื่นพู่กันที่ปลายแตะแล้วเกิดเส้นเมฆ ใช้ลงชื่อในบันทึกตอนใหม่ได้",
+    "category": "gift",
+    "patronId": "wenshu",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "พู่กันขนเมฆ"
+    },
+    "uniqueKey": "gift.003.พู่กันขนเมฆ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · พู่กันขนเมฆ",
+      "body": "พู่กันขนเมฆ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-004",
+    "title": "เข็มทิศอ่าวดารา",
+    "body": "เจ้าแม่ทับทิมมอบเข็มทิศที่ชี้ไปยังจุดชมวิวใหม่ในแผนที่เกม",
+    "category": "gift",
+    "patronId": "mazu",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "เข็มทิศอ่าวดารา"
+    },
+    "uniqueKey": "gift.004.เข็มทิศอ่าวดารา",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เข็มทิศอ่าวดารา",
+      "body": "เข็มทิศอ่าวดารา"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-005",
+    "title": "หยกคู่มิตรภาพ",
+    "body": "เย่ว์เหล่าแบ่งหยกเป็นสองชิ้น ชิ้นหนึ่งให้คุณ อีกชิ้นเก็บไว้ให้ตัวละครที่จะพบในเรื่อง",
+    "category": "gift",
+    "patronId": "yuelao",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "หยกสายสัมพันธ์"
+    },
+    "uniqueKey": "gift.005.หยกคู่มิตรภาพ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · หยกคู่มิตรภาพ",
+      "body": "หยกสายสัมพันธ์"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-006",
+    "title": "ชุดชาทองเจ็ดถ้วย",
+    "body": "แป๊ะกงนำชุดชาสำหรับต้อนรับแขกเจ็ดคนมาวางบนโต๊ะในบ้านจำลองของคุณ",
+    "category": "gift",
+    "patronId": "fude",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ชุดชาทองเจ็ดถ้วย"
+    },
+    "uniqueKey": "gift.006.ชุดชาทองเจ็ดถ้วย",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ชุดชาทองเจ็ดถ้วย",
+      "body": "ชุดชาทองเจ็ดถ้วย"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-007",
+    "title": "เสื้อคลุมเมฆแดง",
+    "body": "กวนอูฝากเสื้อคลุมสำหรับอวตารของคุณ พร้อมเข็มกลัดรูปคำมั่น",
+    "category": "gift",
+    "patronId": "guan-yu",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ชุดอวตารเมฆแดง"
+    },
+    "uniqueKey": "gift.007.เสื้อคลุมเมฆแดง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เสื้อคลุมเมฆแดง",
+      "body": "ชุดอวตารเมฆแดง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-008",
+    "title": "มงกุฎแสงดาว",
+    "body": "ห้องเครื่องทรงสวรรค์วัดขนาดมงกุฎจำลองให้คุณพอดี เป็นของขวัญจากองค์จักรพรรดิ",
+    "category": "gift",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "มงกุฎอวตารแสงดาว"
+    },
+    "uniqueKey": "gift.008.มงกุฎแสงดาว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · มงกุฎแสงดาว",
+      "body": "มงกุฎอวตารแสงดาว"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-009",
+    "title": "กุญแจประตูม่วง",
+    "body": "ผู้พิทักษ์รัตติกาลส่งกุญแจที่ใช้เปิดห้องสะสมลับในโลกเกมได้เพียงห้องเดียว",
+    "category": "gift",
+    "patronId": "yim-choi-sun",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "กุญแจห้องสะสมลับ"
+    },
+    "uniqueKey": "gift.009.กุญแจประตูม่วง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กุญแจประตูม่วง",
+      "body": "กุญแจห้องสะสมลับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-010",
+    "title": "ตะกร้าท้อลายเมฆ",
+    "body": "ซิ่วแชจัดผลท้อประดับในตะกร้าสานและติดป้าย “สำหรับวันอันรื่นรมย์ของคุณ”",
+    "category": "gift",
+    "patronId": "shouxing",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ตะกร้าท้อประดับ"
+    },
+    "uniqueKey": "gift.010.ตะกร้าท้อลายเมฆ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตะกร้าท้อลายเมฆ",
+      "body": "ตะกร้าท้อประดับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-011",
+    "title": "พัดลายฝนทอง",
+    "body": "ลมจากพัดจำลองพาเศษประกายทองเคลื่อนผ่านฉากหน้าห้องของคุณ",
+    "category": "gift",
+    "patronId": "caishen",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "พัดฝนทอง"
+    },
+    "uniqueKey": "gift.011.พัดลายฝนทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · พัดลายฝนทอง",
+      "body": "พัดฝนทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-012",
+    "title": "ขวดเก็บเสียงคลื่น",
+    "body": "เจ้าแม่ทับทิมมอบขวดแก้วที่เปิดแล้วเล่นเสียงคลื่นเบาๆ ภายในเกม",
+    "category": "gift",
+    "patronId": "mazu",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ขวดเสียงอ่าว"
+    },
+    "uniqueKey": "gift.012.ขวดเก็บเสียงคลื่น",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ขวดเก็บเสียงคลื่น",
+      "body": "ขวดเสียงอ่าว"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-013",
+    "title": "กล่องหมากหยก",
+    "body": "เหวินซูเตรียมกล่องหมากสำหรับโต๊ะอ่านหนังสือของคุณ ทุกตัวสลักลายดาวต่างกัน",
+    "category": "gift",
+    "patronId": "wenshu",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ชุดหมากหยก"
+    },
+    "uniqueKey": "gift.013.กล่องหมากหยก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กล่องหมากหยก",
+      "body": "ชุดหมากหยก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-014",
+    "title": "กระจกกรอบบัว",
+    "body": "กระจกของขวัญแสดงอวตารคุณพร้อมข้อความให้กำลังใจที่เปลี่ยนไปตามบทของนิยาย",
+    "category": "gift",
+    "patronId": "guanyin",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "กระจกบัวทอง"
+    },
+    "uniqueKey": "gift.014.กระจกกรอบบัว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กระจกกรอบบัว",
+      "body": "กระจกบัวทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-015",
+    "title": "ผ้าไหมชื่อคุณ",
+    "body": "ช่างสวรรค์ปักชื่อผู้เล่นด้วยด้ายทองบนผ้าไหมสีกรม และส่งพร้อมตราราชสำนัก",
+    "category": "gift",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "ผ้าไหมชื่อผู้เล่น"
+    },
+    "uniqueKey": "gift.015.ผ้าไหมชื่อคุณ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ผ้าไหมชื่อคุณ",
+      "body": "ผ้าไหมชื่อผู้เล่น"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-016",
+    "title": "กล่องดนตรีสี่ฤดู",
+    "body": "เย่ว์เหล่าฝากกล่องดนตรีสี่เพลงไว้ให้ แต่ละเพลงปลดล็อกเมื่อคุณพบเพื่อนใหม่ในเรื่อง",
+    "category": "gift",
+    "patronId": "yuelao",
+    "rarity": "rare",
+    "reward": {
+      "type": "item",
+      "label": "กล่องดนตรีสี่ฤดู"
+    },
+    "uniqueKey": "gift.016.กล่องดนตรีสี่ฤดู",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กล่องดนตรีสี่ฤดู",
+      "body": "กล่องดนตรีสี่ฤดู"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-001",
+    "title": "สถานะ มหาโชคเยือนเรือน",
+    "body": "ตราโชคเหนือบ้านจำลองส่องแสง ระบบเพิ่มโบนัสเหรียญจำลองของเหตุการณ์ถัดไปเป็นเวลา 6 ชั่วโมง",
+    "category": "buff",
+    "patronId": "fude",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "โบนัสเหรียญ +10% • 6 ชม.",
+      "durationHours": 6,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.001.สถานะ มหาโชคเยือนเรือน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ มหาโชคเยือนเรือน",
+      "body": "โบนัสเหรียญ +10% • 6 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-002",
+    "title": "สถานะ ผู้ได้รับความเอ็นดู",
+    "body": "เจ้าแม่กวนอิมฝากกลีบบัวบนหน้าสเตตัส เปิดธีมข้อความอ่อนโยนตลอดวันนี้",
+    "category": "buff",
+    "patronId": "guanyin",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ถ้อยคำอ่อนโยน • 12 ชม.",
+      "durationHours": 12,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.002.สถานะ ผู้ได้รับความเอ็นดู",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ผู้ได้รับความเอ็นดู",
+      "body": "ถ้อยคำอ่อนโยน • 12 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-003",
+    "title": "สถานะ เส้นทางโรยทอง",
+    "body": "แผนที่เกมขีดทางสีทองให้คุณ รางวัลการพบสถานที่ใหม่ครั้งถัดไปเพิ่มหนึ่งชิ้น",
+    "category": "buff",
+    "patronId": "caishen",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ของสะสมเพิ่ม 1 ชิ้น • 4 ชม.",
+      "durationHours": 4,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.003.สถานะ เส้นทางโรยทอง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ เส้นทางโรยทอง",
+      "body": "ของสะสมเพิ่ม 1 ชิ้น • 4 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-004",
+    "title": "สถานะ อ่านลมออก",
+    "body": "เข็มทิศจำลองหมุนเข้าที่ เปิดดูคำใบ้เหตุการณ์ทะเลครั้งถัดไปได้",
+    "category": "buff",
+    "patronId": "mazu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "คำใบ้อ่าวดารา • 8 ชม.",
+      "durationHours": 8,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.004.สถานะ อ่านลมออก",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ อ่านลมออก",
+      "body": "คำใบ้อ่าวดารา • 8 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-005",
+    "title": "สถานะ คำมั่นส่องสว่าง",
+    "body": "ตราของกวนอูปรากฏบนบันทึก เปิดตัวเลือกบทสนทนาพิเศษกับผู้พิทักษ์ในวันนี้",
+    "category": "buff",
+    "patronId": "guan-yu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "บทสนทนาพิเศษ • 12 ชม.",
+      "durationHours": 12,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.005.สถานะ คำมั่นส่องสว่าง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ คำมั่นส่องสว่าง",
+      "body": "บทสนทนาพิเศษ • 12 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-006",
+    "title": "สถานะ ปัญญาเป็นประกาย",
+    "body": "หน้าหนังสือในเกมมีแสงกำกับคำสำคัญ ให้คำใบ้ปริศนาของสมุดสะสมหนึ่งครั้ง",
+    "category": "buff",
+    "patronId": "wenshu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "คำใบ้ปริศนา 1 ครั้ง • 24 ชม.",
+      "durationHours": 24,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.006.สถานะ ปัญญาเป็นประกาย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ปัญญาเป็นประกาย",
+      "body": "คำใบ้ปริศนา 1 ครั้ง • 24 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-007",
+    "title": "สถานะ ดาวต้อนรับ",
+    "body": "ราชสำนักแต่งหน้าจอสถานะของคุณด้วยดาวเล็กๆ และปลดล็อกคำทักทายพิเศษจากผู้ส่งสาร",
+    "category": "buff",
+    "patronId": "jade-emperor",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "คำทักทายราชสำนัก • 12 ชม.",
+      "durationHours": 12,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.007.สถานะ ดาวต้อนรับ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ดาวต้อนรับ",
+      "body": "คำทักทายราชสำนัก • 12 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-008",
+    "title": "สถานะ ด้ายแดงพบเพื่อน",
+    "body": "แผนที่โลกนิยายเผยจุดนัดพบตัวละครมิตรใหม่หนึ่งคน ก่อนที่จุดนั้นจะหายไป",
+    "category": "buff",
+    "patronId": "yuelao",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "จุดพบเพื่อน • 8 ชม.",
+      "durationHours": 8,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.008.สถานะ ด้ายแดงพบเพื่อน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ด้ายแดงพบเพื่อน",
+      "body": "จุดพบเพื่อน • 8 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-009",
+    "title": "สถานะ รัตติกาลอ่อนโยน",
+    "body": "ผู้พิทักษ์เปิดโหมดฉากกลางคืนที่มีโคมม่วง และให้คำใบ้ห้องลับหนึ่งประโยค",
+    "category": "buff",
+    "patronId": "yim-choi-sun",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "คำใบ้ห้องลับ • 6 ชม.",
+      "durationHours": 6,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.009.สถานะ รัตติกาลอ่อนโยน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ รัตติกาลอ่อนโยน",
+      "body": "คำใบ้ห้องลับ • 6 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-010",
+    "title": "สถานะ วันสบายของคุณ",
+    "body": "ซิ่วแชเปลี่ยนฉากพักเป็นสวนลูกท้อ พร้อมเพลงเบาที่เปิดฟังได้ตามต้องการ",
+    "category": "buff",
+    "patronId": "shouxing",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ธีมสวนท้อ • 24 ชม.",
+      "durationHours": 24,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.010.สถานะ วันสบายของคุณ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ วันสบายของคุณ",
+      "body": "ธีมสวนท้อ • 24 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-011",
+    "title": "สถานะ ฝนซองแดง",
+    "body": "เหตุการณ์เงินจำลองสองครั้งถัดไปมีภาพซองแดงพิเศษและโบนัสเหรียญเล็กน้อย",
+    "category": "buff",
+    "patronId": "caishen",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "โบนัสเหรียญ +8% • 2 ครั้ง/6 ชม.",
+      "durationHours": 6,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.011.สถานะ ฝนซองแดง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ฝนซองแดง",
+      "body": "โบนัสเหรียญ +8% • 2 ครั้ง/6 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-012",
+    "title": "สถานะ มิตรภาพอุ่นมือ",
+    "body": "ตัวละครเพื่อนในนิยายจะส่งจดหมายฉบับพิเศษให้คุณภายในบทประจำวัน",
+    "category": "buff",
+    "patronId": "yuelao",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "จดหมายมิตรภาพ • 12 ชม.",
+      "durationHours": 12,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.012.สถานะ มิตรภาพอุ่นมือ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ มิตรภาพอุ่นมือ",
+      "body": "จดหมายมิตรภาพ • 12 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-013",
+    "title": "สถานะ ประตูบ้านเปิดรับโชค",
+    "body": "ห้องจำลองได้ช่องวางของตกแต่งชั่วคราวอีกหนึ่งตำแหน่งสำหรับของขวัญวันนี้",
+    "category": "buff",
+    "patronId": "fude",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ช่องตกแต่ง +1 • 24 ชม.",
+      "durationHours": 24,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.013.สถานะ ประตูบ้านเปิดรับโชค",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ ประตูบ้านเปิดรับโชค",
+      "body": "ช่องตกแต่ง +1 • 24 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-014",
+    "title": "สถานะ สายธารเมตตา",
+    "body": "การรับพรครั้งถัดไปเปิดภาพบัวสีมุกเป็นของสะสมเพิ่มเติมหนึ่งภาพ",
+    "category": "buff",
+    "patronId": "guanyin",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ภาพบัวพิเศษ 1 ภาพ • 8 ชม.",
+      "durationHours": 8,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.014.สถานะ สายธารเมตตา",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ สายธารเมตตา",
+      "body": "ภาพบัวพิเศษ 1 ภาพ • 8 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-015",
+    "title": "สถานะ หมึกทองไหลลื่น",
+    "body": "บันทึกประจำวันสามารถใช้กรอบตัวอักษรหมึกทองและตราประทับใหม่ชั่วคราว",
+    "category": "buff",
+    "patronId": "wenshu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "กรอบบันทึกหมึกทอง • 24 ชม.",
+      "durationHours": 24,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.015.สถานะ หมึกทองไหลลื่น",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ หมึกทองไหลลื่น",
+      "body": "กรอบบันทึกหมึกทอง • 24 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "BUF-016",
+    "title": "สถานะ อารักขาบัญชีดวงดาว",
+    "body": "ระบบเกมสำรองของรางวัลที่ยังไม่เปิดไว้ในห้องรอรับ และแสดงตราอารักขาบนห้องนั้น",
+    "category": "buff",
+    "patronId": "jade-emperor",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "status",
+      "label": "ตราอารักขาคลัง • 12 ชม.",
+      "durationHours": 12,
+      "stackPolicy": "refresh-expiry-no-magnitude-stack",
+      "changesBaseLuck": false
+    },
+    "uniqueKey": "buff.016.สถานะ อารักขาบัญชีดวงดาว",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 7,
+    "notification": {
+      "title": "Lucky Syndrome · สถานะ อารักขาบัญชีดวงดาว",
+      "body": "ตราอารักขาคลัง • 12 ชม."
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-001",
+    "title": "นัดหมายกับผู้ดูแลมรดก",
+    "body": "ผู้ดูแลมรดกในเรื่องส่งนัดพบที่โรงน้ำชาจำลอง เพื่อส่งมอบกุญแจและเอกสารของบทวิลล่าแสงทอง",
+    "category": "meeting",
+    "patronId": "caishen",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "ตอนส่งมอบมรดก"
+    },
+    "uniqueKey": "meeting.001.นัดหมายกับผู้ดูแลมรดก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · นัดหมายกับผู้ดูแลมรดก",
+      "body": "ตอนส่งมอบมรดก"
+    },
+    "followUpIds": [],
+    "prerequisiteEventIds": [
+      "INH-001"
+    ],
+    "followUpDelayHours": 24
+  },
+  {
+    "id": "MET-002",
+    "title": "ผู้เฒ่าที่ป้ายรถราง",
+    "body": "ผู้เฒ่าสมมติข้างป้ายรถรางขอแลกเรื่องเล่าหนึ่งเรื่องกับเหรียญสะสมที่เขาพกมานาน",
+    "category": "meeting",
+    "patronId": "fude",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "เหรียญรถรางมงคล"
+    },
+    "uniqueKey": "meeting.002.ผู้เฒ่าที่ป้ายรถราง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ผู้เฒ่าที่ป้ายรถราง",
+      "body": "เหรียญรถรางมงคล"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-003",
+    "title": "นักเขียนบนเรือเที่ยวค่ำ",
+    "body": "นักเขียนในนิยายชวนคุณตั้งชื่อตอนใหม่ และให้บัตรชมการอ่านต้นฉบับเป็นของขอบคุณ",
+    "category": "meeting",
+    "patronId": "wenshu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "บัตรอ่านต้นฉบับ"
+    },
+    "uniqueKey": "meeting.003.นักเขียนบนเรือเที่ยวค่ำ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · นักเขียนบนเรือเที่ยวค่ำ",
+      "body": "บัตรอ่านต้นฉบับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-004",
+    "title": "ช่างโคมหลงทาง",
+    "body": "คุณบอกทางให้ช่างโคมในเมืองจำลอง เขาจึงชวนไปเลือกโคมพิเศษที่ร้านโดยไม่คิดค่าเหรียญ",
+    "category": "meeting",
+    "patronId": "fude",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "โคมเลือกได้หนึ่งใบ"
+    },
+    "uniqueKey": "meeting.004.ช่างโคมหลงทาง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ช่างโคมหลงทาง",
+      "body": "โคมเลือกได้หนึ่งใบ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-005",
+    "title": "แขกจากราชสำนัก",
+    "body": "ผู้ส่งสารชุดหยกขอเชิญคุณไปชมพิธีเปิดหอสมบัติ เป็นแขกที่มีที่นั่งระบุชื่อ",
+    "category": "meeting",
+    "patronId": "jade-emperor",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "บัตรแขกหอสมบัติ"
+    },
+    "uniqueKey": "meeting.005.แขกจากราชสำนัก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · แขกจากราชสำนัก",
+      "body": "บัตรแขกหอสมบัติ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-006",
+    "title": "กัปตันกับแผนที่เปียกฝน",
+    "body": "กัปตันในเรื่องมอบแผนที่สำรองให้คุณ หลังคุณช่วยอ่านชื่อท่าที่หมึกเลือน",
+    "category": "meeting",
+    "patronId": "mazu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "แผนที่เกาะแสงจันทร์"
+    },
+    "uniqueKey": "meeting.006.กัปตันกับแผนที่เปียกฝน",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กัปตันกับแผนที่เปียกฝน",
+      "body": "แผนที่เกาะแสงจันทร์"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-007",
+    "title": "เพื่อนใหม่ในร้านผ้าไหม",
+    "body": "คนที่เลือกสีผ้าเหมือนคุณชวนทำของตกแต่งคู่กัน เปิดเรื่องย่อมิตรภาพบทใหม่",
+    "category": "meeting",
+    "patronId": "yuelao",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "เรื่องย่อมิตรภาพ 1 บท"
+    },
+    "uniqueKey": "meeting.007.เพื่อนใหม่ในร้านผ้าไหม",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เพื่อนใหม่ในร้านผ้าไหม",
+      "body": "เรื่องย่อมิตรภาพ 1 บท"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-008",
+    "title": "ยามหน้าประตูทอง",
+    "body": "ยามในนิยายจำตราคำมั่นบนเสื้อคุณได้ และพาไปชมลานฝึกที่ยังไม่เคยเปิดในแผนที่",
+    "category": "meeting",
+    "patronId": "guan-yu",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "จุดชมลานผู้พิทักษ์"
+    },
+    "uniqueKey": "meeting.008.ยามหน้าประตูทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ยามหน้าประตูทอง",
+      "body": "จุดชมลานผู้พิทักษ์"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-009",
+    "title": "คนส่งดอกบัว",
+    "body": "เด็กส่งดอกไม้ในเรื่องพบว่าช่อสุดท้ายมีชื่อคุณ จึงมอบให้พร้อมคำอวยพรที่เขียนไว้",
+    "category": "meeting",
+    "patronId": "guanyin",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "ช่อบัวมุก"
+    },
+    "uniqueKey": "meeting.009.คนส่งดอกบัว",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · คนส่งดอกบัว",
+      "body": "ช่อบัวมุก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-010",
+    "title": "เจ้าของร้านยามเที่ยงคืน",
+    "body": "เจ้าของร้านสมมติเปิดตู้เก่าให้คุณเลือกของหนึ่งชิ้น เพราะเห็นกุญแจม่วงที่คุณถือ",
+    "category": "meeting",
+    "patronId": "yim-choi-sun",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "สิทธิ์เลือกของห้องลับ"
+    },
+    "uniqueKey": "meeting.010.เจ้าของร้านยามเที่ยงคืน",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เจ้าของร้านยามเที่ยงคืน",
+      "body": "สิทธิ์เลือกของห้องลับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-011",
+    "title": "นัดชิมชาสวนท้อ",
+    "body": "ผู้ดูแลสวนในนิยายจัดที่นั่งให้คุณใต้ต้นท้อ และส่งบัตรเชิญชมดอกไม้รอบหน้า",
+    "category": "meeting",
+    "patronId": "shouxing",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "บัตรแขกสวนท้อ"
+    },
+    "uniqueKey": "meeting.011.นัดชิมชาสวนท้อ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · นัดชิมชาสวนท้อ",
+      "body": "บัตรแขกสวนท้อ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "MET-012",
+    "title": "นักสะสมที่จำคุณได้",
+    "body": "นักสะสมในงานนิยายจำตรา 777 ของคุณได้ และเสนอแลกของซ้ำกับชิ้นที่ยังขาด",
+    "category": "meeting",
+    "patronId": "caishen",
+    "rarity": "uncommon",
+    "reward": {
+      "type": "story",
+      "label": "โทเคนแลกของสะสม"
+    },
+    "uniqueKey": "meeting.012.นักสะสมที่จำคุณได้",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · นักสะสมที่จำคุณได้",
+      "body": "โทเคนแลกของสะสม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-001",
+    "title": "โคมคุ้มครองคืนฝนพรำ",
+    "body": "ในเรื่อง คืนนี้ฝนลงหนักแต่ผู้พิทักษ์จุดโคมส่งตัวละครคุณถึงเรือน เป็นฉากจบที่อ่อนโยน",
+    "category": "protection",
+    "patronId": "guan-yu",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ภาพฉากคืนฝนพรำ"
+    },
+    "uniqueKey": "protection.001.โคมคุ้มครองคืนฝนพรำ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · โคมคุ้มครองคืนฝนพรำ",
+      "body": "ภาพฉากคืนฝนพรำ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-002",
+    "title": "เอกสารที่ไม่ปลิวหาย",
+    "body": "ลมในห้องสมุดพัดกระดาษกระจาย แต่แผ่นสำคัญในเรื่องตกลงบนโต๊ะคุณอย่างพอดี",
+    "category": "protection",
+    "patronId": "wenshu",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ตราหน้าหนังสือกลับคืน"
+    },
+    "uniqueKey": "protection.002.เอกสารที่ไม่ปลิวหาย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · เอกสารที่ไม่ปลิวหาย",
+      "body": "ตราหน้าหนังสือกลับคืน"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-003",
+    "title": "ร่มบัวบนสะพาน",
+    "body": "ร่มสีมุกปรากฏในฉากจำลองให้ตัวละครคุณใช้เดินข้ามสะพานไปพบเพื่อน",
+    "category": "protection",
+    "patronId": "guanyin",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ร่มบัวสำหรับอวตาร"
+    },
+    "uniqueKey": "protection.003.ร่มบัวบนสะพาน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · ร่มบัวบนสะพาน",
+      "body": "ร่มบัวสำหรับอวตาร"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-004",
+    "title": "ท่าเรือที่รออีกนิด",
+    "body": "เรือในนิยายเลื่อนเวลาออกเพราะรอจดหมายหนึ่งฉบับ คุณจึงขึ้นทันโดยไม่ต้องวิ่ง",
+    "category": "protection",
+    "patronId": "mazu",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ตราเรือเที่ยวพิเศษ"
+    },
+    "uniqueKey": "protection.004.ท่าเรือที่รออีกนิด",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · ท่าเรือที่รออีกนิด",
+      "body": "ตราเรือเที่ยวพิเศษ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-005",
+    "title": "โซ่ทองของคลังรัตติกาล",
+    "body": "ผู้พิทักษ์ตรวจนับสมบัติจำลองให้ครบทุกชิ้น แล้วผูกป้ายชื่อใหม่ที่อ่านง่ายบนกล่อง",
+    "category": "protection",
+    "patronId": "yim-choi-sun",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ป้ายคลังทองม่วง"
+    },
+    "uniqueKey": "protection.005.โซ่ทองของคลังรัตติกาล",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · โซ่ทองของคลังรัตติกาล",
+      "body": "ป้ายคลังทองม่วง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-006",
+    "title": "คำมั่นของผู้ดูแลบ้าน",
+    "body": "แป๊ะกงส่งผู้ดูแลมาช่วยซ่อมประตูบ้านจำลอง จึงปลดล็อกภาพบ้านเวอร์ชันใหม่",
+    "category": "protection",
+    "patronId": "fude",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ภาพบ้านหลังปรับปรุง"
+    },
+    "uniqueKey": "protection.006.คำมั่นของผู้ดูแลบ้าน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · คำมั่นของผู้ดูแลบ้าน",
+      "body": "ภาพบ้านหลังปรับปรุง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-007",
+    "title": "แสงดาวนำจดหมาย",
+    "body": "จดหมายในนิยายเกือบส่งผิดเรือน แต่ตราดาวบนซองช่วยให้ผู้ส่งสารพบชื่อคุณ",
+    "category": "protection",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ตราจดหมายกลับถึงบ้าน"
+    },
+    "uniqueKey": "protection.007.แสงดาวนำจดหมาย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · แสงดาวนำจดหมาย",
+      "body": "ตราจดหมายกลับถึงบ้าน"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-008",
+    "title": "ด้ายแดงผูกของหาย",
+    "body": "ถุงของขวัญจำลองถูกวางผิดโต๊ะ ด้ายแดงที่ผูกไว้ทำให้เพื่อนจำเจ้าของได้",
+    "category": "protection",
+    "patronId": "yuelao",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "เครื่องหมายของขวัญคืนมือ"
+    },
+    "uniqueKey": "protection.008.ด้ายแดงผูกของหาย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · ด้ายแดงผูกของหาย",
+      "body": "เครื่องหมายของขวัญคืนมือ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-009",
+    "title": "ท้องฟ้าหลังพายุในบท",
+    "body": "ฉากพายุของเรื่องปิดลงพร้อมแสงทองเหนืออ่าว คุณได้รับภาพความทรงจำตอนจบ",
+    "category": "protection",
+    "patronId": "mazu",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ภาพอ่าวหลังพายุ"
+    },
+    "uniqueKey": "protection.009.ท้องฟ้าหลังพายุในบท",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · ท้องฟ้าหลังพายุในบท",
+      "body": "ภาพอ่าวหลังพายุ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-010",
+    "title": "เมล็ดท้อที่เก็บไว้ทัน",
+    "body": "ผู้ดูแลสวนในเรื่องช่วยเก็บเมล็ดท้อก่อนฝนมา จึงมีเมล็ดให้คุณปลูกในสวนจำลอง",
+    "category": "protection",
+    "patronId": "shouxing",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "เมล็ดท้อประดับ"
+    },
+    "uniqueKey": "protection.010.เมล็ดท้อที่เก็บไว้ทัน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · เมล็ดท้อที่เก็บไว้ทัน",
+      "body": "เมล็ดท้อประดับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-011",
+    "title": "สำเนากุญแจสวรรค์",
+    "body": "ผู้ส่งสารนำกุญแจสำรองสำหรับห้องจำลองมาฝาก พร้อมป้ายสลักชื่อคุณอย่างเรียบร้อย",
+    "category": "protection",
+    "patronId": "caishen",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "กุญแจสำรองตกแต่ง"
+    },
+    "uniqueKey": "protection.011.สำเนากุญแจสวรรค์",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · สำเนากุญแจสวรรค์",
+      "body": "กุญแจสำรองตกแต่ง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "PRT-012",
+    "title": "ผ้าคลุมหนังสือเล่มโปรด",
+    "body": "เหวินซูห่อหนังสือในฉากนิยายด้วยผ้ากันฝุ่นสีคราม เพื่อให้คุณเปิดอ่านต่อได้ทุกวัน",
+    "category": "protection",
+    "patronId": "wenshu",
+    "rarity": "rare",
+    "reward": {
+      "type": "memory",
+      "label": "ปกผ้าไหมหนังสือ"
+    },
+    "uniqueKey": "protection.012.ผ้าคลุมหนังสือเล่มโปรด",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 30,
+    "notification": {
+      "title": "Lucky Syndrome · ผ้าคลุมหนังสือเล่มโปรด",
+      "body": "ปกผ้าไหมหนังสือ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-001",
+    "title": "เหรียญประตูทิศตะวันออก",
+    "body": "ผู้ส่งสารมอบเหรียญแกะลายประตูตะวันออก เป็นชิ้นแรกของชุดประตูสวรรค์",
+    "category": "collection",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "เหรียญประตูตะวันออก"
+    },
+    "uniqueKey": "collection.001.เหรียญประตูทิศตะวันออก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เหรียญประตูทิศตะวันออก",
+      "body": "เหรียญประตูตะวันออก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-002",
+    "title": "เหรียญประตูทิศตะวันตก",
+    "body": "แสงอาทิตย์ยามค่ำตกบนเหรียญชิ้นใหม่ในกล่องของคุณ เผยลายประตูตะวันตก",
+    "category": "collection",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "เหรียญประตูตะวันตก"
+    },
+    "uniqueKey": "collection.002.เหรียญประตูทิศตะวันตก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เหรียญประตูทิศตะวันตก",
+      "body": "เหรียญประตูตะวันตก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-003",
+    "title": "เหรียญประตูทิศเหนือ",
+    "body": "ไฉ่ซิงเอี๊ยะเปิดลิ้นชักชั้นบนและหยิบเหรียญประตูเหนือให้คุณเป็นพิเศษ",
+    "category": "collection",
+    "patronId": "caishen",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "เหรียญประตูเหนือ"
+    },
+    "uniqueKey": "collection.003.เหรียญประตูทิศเหนือ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เหรียญประตูทิศเหนือ",
+      "body": "เหรียญประตูเหนือ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-004",
+    "title": "เหรียญประตูทิศใต้",
+    "body": "กวนอูส่งเหรียญที่มีลายประตูใต้มาเติมช่องว่างของชุดสะสม",
+    "category": "collection",
+    "patronId": "guan-yu",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "เหรียญประตูใต้"
+    },
+    "uniqueKey": "collection.004.เหรียญประตูทิศใต้",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เหรียญประตูทิศใต้",
+      "body": "เหรียญประตูใต้"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-005",
+    "title": "กลีบบัวสีมุก",
+    "body": "กลีบบัวจำลองแห้งเป็นประกายมุกเมื่อเก็บเข้าอัลบั้ม เติมช่องเมตตาของชุดดอกไม้",
+    "category": "collection",
+    "patronId": "guanyin",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "กลีบบัวมุก"
+    },
+    "uniqueKey": "collection.005.กลีบบัวสีมุก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กลีบบัวสีมุก",
+      "body": "กลีบบัวมุก"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-006",
+    "title": "กลีบบัวสีทอง",
+    "body": "บัวในภาพฉากประจำวันคลี่กลีบทองหนึ่งกลีบให้คุณเก็บเป็นที่ระลึก",
+    "category": "collection",
+    "patronId": "guanyin",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "กลีบบัวทอง"
+    },
+    "uniqueKey": "collection.006.กลีบบัวสีทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กลีบบัวสีทอง",
+      "body": "กลีบบัวทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-007",
+    "title": "ตั๋วรถรางเที่ยวแรก",
+    "body": "ตั๋วกระดาษแข็งจากรถรางจำลองมีเลข 001 และภาพเมืองตอนเช้าที่ไม่มีฉบับซ้ำ",
+    "category": "collection",
+    "patronId": "fude",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ตั๋วรถรางอรุณ"
+    },
+    "uniqueKey": "collection.007.ตั๋วรถรางเที่ยวแรก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตั๋วรถรางเที่ยวแรก",
+      "body": "ตั๋วรถรางอรุณ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-008",
+    "title": "ตั๋วเรือเที่ยวจันทร์",
+    "body": "เจ้าแม่ทับทิมเก็บตั๋วเรือค่ำคืนพระจันทร์เต็มดวงไว้ในสมุดเดินทางของคุณ",
+    "category": "collection",
+    "patronId": "mazu",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ตั๋วเรือจันทร์เต็มดวง"
+    },
+    "uniqueKey": "collection.008.ตั๋วเรือเที่ยวจันทร์",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตั๋วเรือเที่ยวจันทร์",
+      "body": "ตั๋วเรือจันทร์เต็มดวง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-009",
+    "title": "ตราช่างโคมแดง",
+    "body": "ช่างโคมประทับตราประจำร้านลงในอัลบั้มเทศกาล หลังมอบโคมใบใหม่ให้คุณ",
+    "category": "collection",
+    "patronId": "fude",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ตราช่างโคมแดง"
+    },
+    "uniqueKey": "collection.009.ตราช่างโคมแดง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตราช่างโคมแดง",
+      "body": "ตราช่างโคมแดง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-010",
+    "title": "ตรานักเขียนหมึกทอง",
+    "body": "เหวินซูลงตราหมึกทองท้ายบทที่คุณอ่านจบ เป็นหลักหมายของชุดห้องสมุด",
+    "category": "collection",
+    "patronId": "wenshu",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ตรานักเขียนทอง"
+    },
+    "uniqueKey": "collection.010.ตรานักเขียนหมึกทอง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตรานักเขียนหมึกทอง",
+      "body": "ตรานักเขียนทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-011",
+    "title": "ดาวหยกดวงเล็ก",
+    "body": "ดาวตกจำลองกลายเป็นชิ้นหยกใสในมือผู้ส่งสาร เขานำมาวางบนชั้นสะสมของคุณ",
+    "category": "collection",
+    "patronId": "jade-emperor",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ดาวหยกใส"
+    },
+    "uniqueKey": "collection.011.ดาวหยกดวงเล็ก",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ดาวหยกดวงเล็ก",
+      "body": "ดาวหยกใส"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-012",
+    "title": "ด้ายแดงปมคู่",
+    "body": "เย่ว์เหล่าสอนตัวละครคุณผูกปมสองชั้น แล้วฝากเส้นที่เสร็จแล้วไว้ในอัลบั้ม",
+    "category": "collection",
+    "patronId": "yuelao",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ด้ายแดงปมคู่"
+    },
+    "uniqueKey": "collection.012.ด้ายแดงปมคู่",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ด้ายแดงปมคู่",
+      "body": "ด้ายแดงปมคู่"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-013",
+    "title": "กระดิ่งประตูม่วง",
+    "body": "กระดิ่งเล็กจากห้องรัตติกาลส่งเสียงครั้งเดียวเมื่อถูกวางในช่องสะสมที่ตรงกัน",
+    "category": "collection",
+    "patronId": "yim-choi-sun",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "กระดิ่งรัตติกาล"
+    },
+    "uniqueKey": "collection.013.กระดิ่งประตูม่วง",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · กระดิ่งประตูม่วง",
+      "body": "กระดิ่งรัตติกาล"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-014",
+    "title": "ตราท้อลายเมฆ",
+    "body": "ซิ่วแชประทับลายท้อบนไม้แกะเล็กๆ มอบเป็นชิ้นสุดท้ายของชุดสวนวันพัก",
+    "category": "collection",
+    "patronId": "shouxing",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "ตราท้อเมฆ"
+    },
+    "uniqueKey": "collection.014.ตราท้อลายเมฆ",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ตราท้อลายเมฆ",
+      "body": "ตราท้อเมฆ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-015",
+    "title": "แผ่นทองลายคำมั่น",
+    "body": "กวนอูมอบแผ่นทองสลักลายแต่งใหม่ในโลกเกม สำหรับเติมอัลบั้มผู้พิทักษ์",
+    "category": "collection",
+    "patronId": "guan-yu",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "แผ่นทองคำมั่น"
+    },
+    "uniqueKey": "collection.015.แผ่นทองลายคำมั่น",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · แผ่นทองลายคำมั่น",
+      "body": "แผ่นทองคำมั่น"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "COL-016",
+    "title": "เหรียญโชคหมายเลข 777",
+    "body": "เหรียญที่เพิ่งผลิตในท้องพระคลังมีหมายเลข 777 ตรงกับระดับโชคประจำตัวคุณ",
+    "category": "collection",
+    "patronId": "caishen",
+    "rarity": "rare",
+    "reward": {
+      "type": "collectible",
+      "label": "เหรียญรุ่น 777"
+    },
+    "uniqueKey": "collection.016.เหรียญโชคหมายเลข 777",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · เหรียญโชคหมายเลข 777",
+      "body": "เหรียญรุ่น 777"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-001",
+    "title": "ชาถ้วยโปรดที่พอดีอุณหภูมิ",
+    "body": "ในเรื่อง พนักงานยกชามาถึงโต๊ะคุณในจังหวะที่กลิ่นหอมที่สุด และวาดดาวบนกระดาษรองถ้วย",
+    "category": "everyday",
+    "patronId": "shouxing",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "สติกเกอร์ดาวโรงชา"
+    },
+    "uniqueKey": "everyday.001.ชาถ้วยโปรดที่พอดีอุณหภูมิ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ชาถ้วยโปรดที่พอดีอุณหภูมิ",
+      "body": "สติกเกอร์ดาวโรงชา"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-002",
+    "title": "ที่นั่งริมหน้าต่างยังว่าง",
+    "body": "รถรางในเมืองจำลองเหลือที่นั่งชมอ่าวอยู่หนึ่งที่ เหมาะกับจดหมายที่คุณกำลังเปิดอ่าน",
+    "category": "everyday",
+    "patronId": "mazu",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ภาพความทรงจำริมหน้าต่าง"
+    },
+    "uniqueKey": "everyday.002.ที่นั่งริมหน้าต่างยังว่าง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ที่นั่งริมหน้าต่างยังว่าง",
+      "body": "ภาพความทรงจำริมหน้าต่าง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-003",
+    "title": "ร้านขนมแถมชิ้นสุดท้าย",
+    "body": "แม่ค้าในนิยายห่อขนมชิ้นพิเศษให้คุณ เพราะกล่องของคุณมีที่ว่างพอดี",
+    "category": "everyday",
+    "patronId": "fude",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ขนมมงคลประดับ"
+    },
+    "uniqueKey": "everyday.003.ร้านขนมแถมชิ้นสุดท้าย",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ร้านขนมแถมชิ้นสุดท้าย",
+      "body": "ขนมมงคลประดับ"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-004",
+    "title": "เพลงที่นึกถึงดังขึ้นพอดี",
+    "body": "ร้านดนตรีจำลองเปิดเพลงที่ตัวละครคุณเพิ่งนึกถึง และส่งชื่อเพลงไว้ในสมุดบันทึก",
+    "category": "everyday",
+    "patronId": "yuelao",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "เพลงบรรยากาศโรงชา"
+    },
+    "uniqueKey": "everyday.004.เพลงที่นึกถึงดังขึ้นพอดี",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · เพลงที่นึกถึงดังขึ้นพอดี",
+      "body": "เพลงบรรยากาศโรงชา"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-005",
+    "title": "ดอกไม้บานตรงวันมาเยือน",
+    "body": "สวนจำลองเปิดดอกบัวสีใหม่ในวันที่คุณเดินผ่านครั้งแรก จึงมีภาพพิเศษให้เก็บ",
+    "category": "everyday",
+    "patronId": "guanyin",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ภาพบัวแรกแย้ม"
+    },
+    "uniqueKey": "everyday.005.ดอกไม้บานตรงวันมาเยือน",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ดอกไม้บานตรงวันมาเยือน",
+      "body": "ภาพบัวแรกแย้ม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-006",
+    "title": "หนังสือเล่มสุดท้ายบนชั้น",
+    "body": "เล่มที่คุณอยากอ่านในโลกนิยายเหลืออยู่หนึ่งเล่ม พร้อมที่คั่นสีทองที่แถมมา",
+    "category": "everyday",
+    "patronId": "wenshu",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ที่คั่นหนังสือดาว"
+    },
+    "uniqueKey": "everyday.006.หนังสือเล่มสุดท้ายบนชั้น",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · หนังสือเล่มสุดท้ายบนชั้น",
+      "body": "ที่คั่นหนังสือดาว"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-007",
+    "title": "ฝนหยุดก่อนข้ามถนนในบท",
+    "body": "ตัวละครคุณพับร่มแล้วพบรุ้งเหนือถนนในฉาก ได้ภาพความทรงจำสั้นๆ กลับมา",
+    "category": "everyday",
+    "patronId": "mazu",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ภาพรุ้งกลางเมือง"
+    },
+    "uniqueKey": "everyday.007.ฝนหยุดก่อนข้ามถนนในบท",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ฝนหยุดก่อนข้ามถนนในบท",
+      "body": "ภาพรุ้งกลางเมือง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-008",
+    "title": "คำชมบนกระดาษแผ่นเล็ก",
+    "body": "เพื่อนในนิยายฝากข้อความว่า “วันนี้คุณช่วยให้ที่นี่สดใสขึ้น” ไว้บนโต๊ะ",
+    "category": "everyday",
+    "patronId": "yuelao",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ข้อความมิตรภาพสะสม"
+    },
+    "uniqueKey": "everyday.008.คำชมบนกระดาษแผ่นเล็ก",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · คำชมบนกระดาษแผ่นเล็ก",
+      "body": "ข้อความมิตรภาพสะสม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-009",
+    "title": "พบเหรียญตกแต่งในเสื้อเก่า",
+    "body": "เสื้อคลุมอวตารมีกระเป๋าลับเล็กๆ ภายในเก็บเหรียญประดับที่คุณลืมไว้ในบทก่อน",
+    "category": "everyday",
+    "patronId": "caishen",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "เหรียญประดับเก่า"
+    },
+    "uniqueKey": "everyday.009.พบเหรียญตกแต่งในเสื้อเก่า",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · พบเหรียญตกแต่งในเสื้อเก่า",
+      "body": "เหรียญประดับเก่า"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-010",
+    "title": "โต๊ะชมจันทร์ถูกจองไว้ให้",
+    "body": "ผู้ดูแลเรือนพักจำลองจำได้ว่าคุณชอบดูจันทร์ จึงเก็บโต๊ะมุมดีไว้ให้คืนนี้",
+    "category": "everyday",
+    "patronId": "shouxing",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ฉากโต๊ะชมจันทร์"
+    },
+    "uniqueKey": "everyday.010.โต๊ะชมจันทร์ถูกจองไว้ให้",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · โต๊ะชมจันทร์ถูกจองไว้ให้",
+      "body": "ฉากโต๊ะชมจันทร์"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-011",
+    "title": "ทางลัดผ่านสวนหอม",
+    "body": "ประตูสวนจำลองเปิดเป็นครั้งแรก ทำให้ตัวละครคุณได้เห็นกำแพงดอกไม้ด้านใน",
+    "category": "everyday",
+    "patronId": "fude",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ภาพทางลัดสวนหอม"
+    },
+    "uniqueKey": "everyday.011.ทางลัดผ่านสวนหอม",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ทางลัดผ่านสวนหอม",
+      "body": "ภาพทางลัดสวนหอม"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-012",
+    "title": "ข้อความตอบกลับที่อบอุ่น",
+    "body": "ตัวละครที่คุณเคยช่วยในเรื่องส่งจดหมายตอบมา พร้อมภาพวาดดาวเล็กๆ ของเขา",
+    "category": "everyday",
+    "patronId": "guan-yu",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "จดหมายพร้อมภาพดาว"
+    },
+    "uniqueKey": "everyday.012.ข้อความตอบกลับที่อบอุ่น",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ข้อความตอบกลับที่อบอุ่น",
+      "body": "จดหมายพร้อมภาพดาว"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-013",
+    "title": "ช้อนทองเล็กในกล่องชา",
+    "body": "กล่องชาของขวัญมีช้อนประดับขนาดเล็กซ่อนอยู่ในช่องด้านข้างที่เพิ่งสังเกตเห็น",
+    "category": "everyday",
+    "patronId": "caishen",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ช้อนทองของตกแต่ง"
+    },
+    "uniqueKey": "everyday.013.ช้อนทองเล็กในกล่องชา",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · ช้อนทองเล็กในกล่องชา",
+      "body": "ช้อนทองของตกแต่ง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-014",
+    "title": "เงาบัวบนกำแพงห้อง",
+    "body": "แสงยามเย็นในบ้านจำลองลอดผ่านโคมและวาดเงาบัวไว้บนกำแพงอย่างพอดี",
+    "category": "everyday",
+    "patronId": "guanyin",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "wallpaper เงาบัว"
+    },
+    "uniqueKey": "everyday.014.เงาบัวบนกำแพงห้อง",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · เงาบัวบนกำแพงห้อง",
+      "body": "wallpaper เงาบัว"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-015",
+    "title": "สมุดหน้าใหม่เปิดตรงบทดี",
+    "body": "ลมพลิกสมุดจำลองไปหน้าที่บอกว่าเรื่องราวดีๆ ของคุณยังเขียนต่อได้อีกมาก",
+    "category": "everyday",
+    "patronId": "wenshu",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "กรอบข้อความเริ่มบทใหม่"
+    },
+    "uniqueKey": "everyday.015.สมุดหน้าใหม่เปิดตรงบทดี",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · สมุดหน้าใหม่เปิดตรงบทดี",
+      "body": "กรอบข้อความเริ่มบทใหม่"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "DAY-016",
+    "title": "โคมสุดท้ายยังสว่างรอ",
+    "body": "เมื่อคุณกลับถึงบ้านในตอนจบของนิยาย โคมหน้าประตูยังส่องแสงรออยู่เสมอ",
+    "category": "everyday",
+    "patronId": "yim-choi-sun",
+    "rarity": "common",
+    "reward": {
+      "type": "cosmetic",
+      "label": "ฉากกลับบ้านแสงทอง"
+    },
+    "uniqueKey": "everyday.016.โคมสุดท้ายยังสว่างรอ",
+    "repeatPolicy": "cooldown",
+    "cooldownDays": 14,
+    "notification": {
+      "title": "Lucky Syndrome · โคมสุดท้ายยังสว่างรอ",
+      "body": "ฉากกลับบ้านแสงทอง"
+    },
+    "followUpIds": []
+  },
+  {
+    "id": "GFT-017",
+    "title": "เจ้าแม่กวนอิมเปิดท้องพระคลัง",
+    "body": "ในโลกนิยาย เจ้าแม่กวนอิมเปิดท้องพระคลังบัวให้คุณยืมถุงเงินแห่งกำลังใจ 8,888,888 บาทจำลอง การยืมนี้เป็นพิธีในเรื่อง ไม่มีหนี้ ดอกเบี้ย หรือการชำระเงินจริง",
+    "category": "gift",
+    "patronId": "guanyin",
+    "rarity": "legendary",
+    "reward": {
+      "type": "currency",
+      "amount": 8888888,
+      "unit": "บาทจำลอง",
+      "label": "ถุงเงินท้องพระคลังบัวจำลอง"
+    },
+    "uniqueKey": "guanyin.lotus-treasury.first-opening",
+    "repeatPolicy": "once",
+    "cooldownDays": 0,
+    "notification": {
+      "title": "Lucky Syndrome · ท้องพระคลังบัวเปิดแล้ว",
+      "body": "รับ 8,888,888 บาท จากเจ้าแม่กวนอิม"
+    },
+    "followUpIds": []
+  }
+]

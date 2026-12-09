@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "assetCount": 19,
+  "assets": [
+    {
+      "id": "brand-seal",
+      "path": "assets/vector/brand-seal.svg",
+      "title": "Lucky Syndrome golden celestial seal",
+      "purpose": "Primary app mark, status seal; minimum 40px",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "notification-mark",
+      "path": "assets/vector/notification-mark.svg",
+      "title": "Lucky Syndrome monochrome notification icon",
+      "purpose": "Android small icon: opaque white paths on transparent background; export density-specific PNG",
+      "viewBox": "0 0 24 24",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "ingot",
+      "path": "assets/vector/ingot.svg",
+      "title": "Gold fortune ingot",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "fortune-coin",
+      "path": "assets/vector/fortune-coin.svg",
+      "title": "Square hole celestial coin",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "lotus",
+      "path": "assets/vector/lotus.svg",
+      "title": "Jade and gold lotus blossom",
+      "purpose": "Guanyin-inspired treasury category and blessing icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "scroll",
+      "path": "assets/vector/scroll.svg",
+      "title": "Golden decree scroll",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "red-envelope",
+      "path": "assets/vector/red-envelope.svg",
+      "title": "Scarlet fortune envelope",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "treasure-chest",
+      "path": "assets/vector/treasure-chest.svg",
+      "title": "Heavenly treasure chest",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "jade-pendant",
+      "path": "assets/vector/jade-pendant.svg",
+      "title": "Jade guardian pendant",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "villa",
+      "path": "assets/vector/villa.svg",
+      "title": "Fortune villa and land",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "stock-certificate",
+      "path": "assets/vector/stock-certificate.svg",
+      "title": "Fictional share certificate",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "blessing-star",
+      "path": "assets/vector/blessing-star.svg",
+      "title": "Eight point fortune star",
+      "purpose": "Rare reward burst; rotate only on reveal",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "guardian-seal",
+      "path": "assets/vector/guardian-seal.svg",
+      "title": "Fictional night gate guardian seal",
+      "purpose": "Fictional underworld guardian; no real temple iconography claim",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "cloud-ornament",
+      "path": "assets/vector/cloud-ornament.svg",
+      "title": "Auspicious curling cloud ornament",
+      "purpose": "Section divider / decorative frame; hide from accessibility tree",
+      "viewBox": "0 0 256 96",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "dragon-ornament",
+      "path": "assets/vector/dragon-ornament.svg",
+      "title": "Stylized golden dragon guardian ornament",
+      "purpose": "Hero flourish / reward framing; decorative stylized creature",
+      "viewBox": "0 0 256 176",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "blessing-frame",
+      "path": "assets/vector/blessing-frame.svg",
+      "title": "Gilded ceremonial mobile reward frame",
+      "purpose": "Transparent reward card border; preserve aspect ratio, do not stretch",
+      "viewBox": "0 0 320 480",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "heavenly-gate",
+      "path": "assets/vector/heavenly-gate.svg",
+      "title": "Celestial golden gate",
+      "purpose": "Expandable reward gate; layer split required for native hinge animation",
+      "viewBox": "0 0 256 256",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "divine-eye",
+      "path": "assets/vector/divine-eye.svg",
+      "title": "Watching celestial eye",
+      "purpose": "Patrons watching status; benevolent fictional presence",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    },
+    {
+      "id": "lantern",
+      "path": "assets/vector/lantern.svg",
+      "title": "Hong Kong scarlet lantern",
+      "purpose": "Reward icon",
+      "viewBox": "0 0 64 64",
+      "source": "self-created",
+      "license": "Original project asset; project owner determines redistribution license",
+      "format": "image/svg+xml"
+    }
+  ]
+}

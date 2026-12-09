@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower. The ledger, SeenOnce keys and settings must survive restore together. -->
+<full-backup-content>
+    <include domain="database" path="lucky.db" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

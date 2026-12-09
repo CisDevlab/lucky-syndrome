@@ -1,0 +1,479 @@
+{
+  "method": "Editorial concept tournament by root agent, 16 entries authored by 3 studio agents; not independent human teams or user testing. Revisions read before next-round judgments.",
+  "date": "2026-12-09",
+  "rubric": [
+    {
+      "criterion": "ภาพจำทองมงคล / HK / ตรง brief",
+      "max": 30
+    },
+    {
+      "criterion": "แจ้งเตือนและอ่านซ้ำระหว่างวัน",
+      "max": 25
+    },
+    {
+      "criterion": "light novel และเหตุการณ์ไม่ซ้ำ",
+      "max": 20
+    },
+    {
+      "criterion": "แอนิเมชันและความเป็นไปได้",
+      "max": 15
+    },
+    {
+      "criterion": "การอ่าน/เข้าถึง/ใช้มือเดียว",
+      "max": 10
+    }
+  ],
+  "teams": [
+    {
+      "id": "T01",
+      "name": "พระราชโองการมหาโชค",
+      "initialScore": 90,
+      "initialComponents": [
+        29,
+        21,
+        18,
+        14,
+        8
+      ],
+      "score": 97,
+      "finalComponents": [
+        30,
+        24,
+        20,
+        14,
+        9
+      ],
+      "place": 1,
+      "eliminated": null
+    },
+    {
+      "id": "T02",
+      "name": "ท้องพระคลังหยก",
+      "initialScore": 87,
+      "initialComponents": [
+        24,
+        24,
+        17,
+        13,
+        9
+      ],
+      "score": 87,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T03",
+      "name": "ค่ำคืนมงคล",
+      "initialScore": 85,
+      "initialComponents": [
+        28,
+        20,
+        16,
+        13,
+        8
+      ],
+      "score": 85,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T04",
+      "name": "พงศาวดารบัวทอง",
+      "initialScore": 84,
+      "initialComponents": [
+        23,
+        21,
+        19,
+        12,
+        9
+      ],
+      "score": 84,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T05",
+      "name": "ตลาดสวรรค์ 777",
+      "initialScore": 82,
+      "initialComponents": [
+        26,
+        20,
+        16,
+        13,
+        7
+      ],
+      "score": 82,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T06",
+      "name": "ตราประทับดาราชะตา",
+      "initialScore": 85,
+      "initialComponents": [
+        27,
+        20,
+        17,
+        14,
+        7
+      ],
+      "score": 85,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T07",
+      "name": "ท้องพระคลังบัวหยก",
+      "initialScore": 91,
+      "initialComponents": [
+        27,
+        24,
+        17,
+        14,
+        9
+      ],
+      "score": 96,
+      "finalComponents": [
+        28,
+        25,
+        19,
+        14,
+        10
+      ],
+      "place": 2,
+      "eliminated": null
+    },
+    {
+      "id": "T08",
+      "name": "สวรรค์เกาลูน",
+      "initialScore": 90,
+      "initialComponents": [
+        29,
+        22,
+        18,
+        13,
+        8
+      ],
+      "score": 95,
+      "finalComponents": [
+        30,
+        24,
+        19,
+        14,
+        8
+      ],
+      "place": 3,
+      "eliminated": null
+    },
+    {
+      "id": "T09",
+      "name": "ราชสำนักอั่งเปา",
+      "initialScore": 86,
+      "initialComponents": [
+        28,
+        21,
+        16,
+        14,
+        7
+      ],
+      "score": 89,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 8 ทีม"
+    },
+    {
+      "id": "T10",
+      "name": "บัญชีทองสวรรค์",
+      "initialScore": 83,
+      "initialComponents": [
+        22,
+        25,
+        16,
+        11,
+        9
+      ],
+      "score": 83,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T11",
+      "name": "ตราผู้พิทักษ์ประตูรัตติกาล",
+      "initialScore": 81,
+      "initialComponents": [
+        25,
+        19,
+        17,
+        13,
+        7
+      ],
+      "score": 81,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T12",
+      "name": "หอราชโองการ",
+      "initialScore": 88,
+      "initialComponents": [
+        28,
+        20,
+        19,
+        13,
+        8
+      ],
+      "score": 94,
+      "finalComponents": [
+        29,
+        23,
+        20,
+        14,
+        8
+      ],
+      "place": null,
+      "eliminated": "ชิงที่สาม"
+    },
+    {
+      "id": "T13",
+      "name": "สำนักทะเบียนยมโลก",
+      "initialScore": 82,
+      "initialComponents": [
+        24,
+        20,
+        18,
+        13,
+        7
+      ],
+      "score": 87,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 8 ทีม"
+    },
+    {
+      "id": "T14",
+      "name": "เทพกำลังติดตามคุณ",
+      "initialScore": 87,
+      "initialComponents": [
+        24,
+        24,
+        18,
+        13,
+        8
+      ],
+      "score": 91,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 8 ทีม"
+    },
+    {
+      "id": "T15",
+      "name": "ตลาดหยกเหนือเมฆ",
+      "initialScore": 80,
+      "initialComponents": [
+        25,
+        20,
+        16,
+        12,
+        7
+      ],
+      "score": 80,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 16 ทีม"
+    },
+    {
+      "id": "T16",
+      "name": "โรงมหรสพมังกรทอง",
+      "initialScore": 84,
+      "initialComponents": [
+        28,
+        19,
+        18,
+        13,
+        6
+      ],
+      "score": 88,
+      "finalComponents": null,
+      "place": null,
+      "eliminated": "รอบ 8 ทีม"
+    }
+  ],
+  "rounds": [
+    {
+      "name": "รอบ 16 ทีม",
+      "matches": [
+        {
+          "a": "T01",
+          "b": "T10",
+          "winner": "T01",
+          "scoreA": 90,
+          "scoreB": 83,
+          "reason": "วังทองตรง brief เกมมหาโชคกว่า แต่ T10 อ่านเงินเข้าเหนือกว่า",
+          "adopted": "T01 รับ receipt สีงาช้าง ยอด/ผู้ส่ง/เวลา และ deep link ประวัติ"
+        },
+        {
+          "a": "T02",
+          "b": "T07",
+          "winner": "T07",
+          "scoreA": 87,
+          "scoreB": 91,
+          "reason": "บัวหยกมีภาพจำและพิธีที่ชัดกว่าบัญชีล้วน",
+          "adopted": "T07 รับ treasury readability และ lock-screen privacy"
+        },
+        {
+          "a": "T03",
+          "b": "T08",
+          "winner": "T08",
+          "scoreA": 85,
+          "scoreB": 90,
+          "reason": "T08 เปลี่ยนเมืองฮ่องกงเป็นสาส์นจากเทพได้ชัดกว่า",
+          "adopted": "T08 รับเส้นทางเมืองเป็น event timeline"
+        },
+        {
+          "a": "T04",
+          "b": "T12",
+          "winner": "T12",
+          "scoreA": 84,
+          "scoreB": 88,
+          "reason": "หอราชโองการรักษาความอลังการได้มากกว่าเล่มนิยาย",
+          "adopted": "T12 รับ chapter archive และภาพรางวัลจาก T04"
+        },
+        {
+          "a": "T05",
+          "b": "T09",
+          "winner": "T09",
+          "scoreA": 82,
+          "scoreB": 86,
+          "reason": "อั่งเปามี focal action ที่ชัดกว่าตลาดหลายแผง",
+          "adopted": "T09 รับชุดสะสมฟรีและรับทั้งหมด"
+        },
+        {
+          "a": "T06",
+          "b": "T14",
+          "winner": "T14",
+          "scoreA": 85,
+          "scoreB": 87,
+          "reason": "ฟีดเทพตอบการรับข่าวหลายครั้งได้ดีกว่าวงสเตตัส",
+          "adopted": "T14 รับตรา777คงที่แยกจาก buff"
+        },
+        {
+          "a": "T11",
+          "b": "T13",
+          "winner": "T13",
+          "scoreA": 81,
+          "scoreB": 82,
+          "reason": "ทะเบียนยมโลกมีพื้นที่เรื่องเล่ามากกว่า gate skin",
+          "adopted": "T13 รับประตูโทนอุ่นและถ้อยคำคุ้มครอง"
+        },
+        {
+          "a": "T15",
+          "b": "T16",
+          "winner": "T16",
+          "scoreA": 80,
+          "scoreB": 84,
+          "reason": "โรงมหรสพมีเอกลักษณ์ HK และบทนิยายเด่นกว่า",
+          "adopted": "T16 รับ gallery วัตถุและประวัติที่มา"
+        }
+      ]
+    },
+    {
+      "name": "รอบ 8 ทีม · หลังปรับแบบ R1",
+      "matches": [
+        {
+          "a": "T01",
+          "b": "T09",
+          "winner": "T01",
+          "scoreA": 94,
+          "scoreB": 89,
+          "reason": "T01 ผสาน spectacle กับ receipt ได้สมดุลกว่า",
+          "adopted": "ตราซองแดงขนาดเล็กและชั้นสะสมแบบเลือกเปิด"
+        },
+        {
+          "a": "T07",
+          "b": "T13",
+          "winner": "T07",
+          "scoreA": 94,
+          "scoreB": 87,
+          "reason": "T07 ใช้งานซ้ำทั้งวันได้สบายกว่าโดยยังมีพิธีใหญ่",
+          "adopted": "ประตูผู้พิทักษ์อบอุ่นเป็น rare skin"
+        },
+        {
+          "a": "T08",
+          "b": "T14",
+          "winner": "T08",
+          "scoreA": 93,
+          "scoreB": 91,
+          "reason": "T08 มีภาพจำฮ่องกงเด่นกว่าและทำ feed ได้ใกล้กัน",
+          "adopted": "ช่องสาส์นตามเทพและแยก777จากพรหมดอายุ"
+        },
+        {
+          "a": "T12",
+          "b": "T16",
+          "winner": "T12",
+          "scoreA": 92,
+          "scoreB": 88,
+          "reason": "หอเก็บเรื่องย้อนอ่านง่ายกว่าโปสเตอร์และม่าน",
+          "adopted": "ม่านเฉพาะเรื่อง once พร้อม prop thumbnails"
+        }
+      ]
+    },
+    {
+      "name": "รอบรองชนะเลิศ · หลังปรับแบบ R2",
+      "matches": [
+        {
+          "a": "T01",
+          "b": "T12",
+          "winner": "T01",
+          "scoreA": 96,
+          "scoreB": 94,
+          "reason": "T01 รับเงินถี่ได้กระชับกว่าและพิธีตำนานสั้นกว่า",
+          "adopted": "chapter snapshot และ provenance ของ T12 โดยหน้าแรกยังสั้น"
+        },
+        {
+          "a": "T07",
+          "b": "T08",
+          "winner": "T07",
+          "scoreA": 96,
+          "scoreB": 95,
+          "reason": "T07 อ่านต่อเนื่องง่ายกว่า ส่วน T08 ชนะด้านกลิ่นอายฮ่องกง",
+          "adopted": "ตราประจำเทพและข้อความสั้น 3 ใบบนหน้าแรก"
+        }
+      ]
+    },
+    {
+      "name": "ชิงอันดับสาม",
+      "matches": [
+        {
+          "a": "T08",
+          "b": "T12",
+          "winner": "T08",
+          "scoreA": 95,
+          "scoreB": 94,
+          "reason": "สวรรค์เกาลูนเป็นทางเลือกที่ต่างจากวังทอง และตรง notification-first กว่า",
+          "adopted": "ไม่มีการปรับระหว่างรอบหลังแพ้; หลังชนะเก็บ chapter view เป็น backlog"
+        }
+      ]
+    },
+    {
+      "name": "รอบชิงชนะเลิศ · หลังปรับแบบ R3",
+      "matches": [
+        {
+          "a": "T01",
+          "b": "T07",
+          "winner": "T01",
+          "scoreA": 97,
+          "scoreB": 96,
+          "reason": "โจทย์ให้น้ำหนักเกมทองอลังการและระบบ light novel; T01 ชัดกว่าเล็กน้อย ขณะที่ T07 เหมาะกับใช้ทั้งวันมากที่สุด",
+          "adopted": "เก็บ balance privacy และจังหวะนุ่มจาก T07 เป็น shared design system ไม่เปลี่ยนธีมหลัก"
+        }
+      ]
+    }
+  ]
+}

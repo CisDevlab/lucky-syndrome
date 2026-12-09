@@ -1,0 +1,76 @@
+{
+  "timezone": "Asia/Bangkok",
+  "status": "design-example-not-running-scheduler",
+  "quietHours": {
+    "start": "22:00",
+    "end": "08:00"
+  },
+  "baseLuck": 777,
+  "moneyPerDay": {
+    "default": 6,
+    "minimum": 3,
+    "maximum": 10
+  },
+  "storyMinimumPerDay": 1,
+  "entries": [
+    {
+      "localTime": "08:18",
+      "eventId": "MNY-002",
+      "purpose": "เงินเข้าครั้งแรก"
+    },
+    {
+      "localTime": "09:47",
+      "eventId": "MNY-004",
+      "purpose": "เงินเข้าระหว่างเช้า"
+    },
+    {
+      "localTime": "11:08",
+      "eventId": "BUF-003",
+      "purpose": "สถานะประจำวัน"
+    },
+    {
+      "localTime": "12:26",
+      "eventId": "MNY-001",
+      "purpose": "receipt จากผู้ส่งแต่ง",
+      "resolvedSenderExample": "XX4165"
+    },
+    {
+      "localTime": "14:12",
+      "eventId": "INH-001",
+      "purpose": "เหตุการณ์ประจำวัน one-shot"
+    },
+    {
+      "localTime": "15:38",
+      "eventId": "MNY-003",
+      "purpose": "เงินเข้าช่วงบ่าย"
+    },
+    {
+      "localTime": "17:21",
+      "eventId": "COL-001",
+      "purpose": "ของสะสม"
+    },
+    {
+      "localTime": "18:40",
+      "eventId": "MNY-008",
+      "purpose": "เงินเข้าเย็น"
+    },
+    {
+      "localTime": "20:28",
+      "eventId": "MNY-016",
+      "purpose": "เงินเข้าปิดวัน"
+    }
+  ],
+  "followUp": {
+    "eventId": "MET-001",
+    "minimumDelayHours": 24,
+    "requires": "INH-001 settled",
+    "deliveryNote": "นัดหมายเป็นบทในเกม ไม่ติดต่อบุคคลจริง"
+  },
+  "productionRules": [
+    "คำนวณวันตาม timezone ผู้ใช้และ DST หากเดินทาง",
+    "เคารพ quiet hours และระบบสิทธิ์ notification",
+    "ใช้ unique occurrence ID เพื่อป้องกันแจกซ้ำจาก retry",
+    "เงิน 6 ครั้งและ story 1 ครั้งเป็นค่า default; extra buff/collection เปิดปิดได้",
+    "ไม่รับประกันเวลา OS ส่ง push ตรงนาที; inbox เก็บสิ่งที่เกิดขึ้นไว้"
+  ]
+}

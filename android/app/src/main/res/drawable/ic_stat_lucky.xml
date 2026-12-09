@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-converted from assets/vector/notification-mark.svg (monochrome status-bar icon). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,1L20,5L23,12L20,19L12,23L4,19L1,12L4,5ZM12,4L6,7L4,12L6,17L12,20L18,17L20,12L18,7Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7,7H12V9L9,17H7L10,9H7ZM13,7H18V9L15,17H13L16,9H13Z" />
+</vector>
